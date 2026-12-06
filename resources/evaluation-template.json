@@ -1,0 +1,149 @@
+{
+  "schema": "scientific-evaluation-protocol-v1",
+  "status": "fillable_template_not_executed",
+  "literature_cutoff": "2026-11-02",
+  "prepared": "2026-11-11",
+  "protocol_id": null,
+  "instructions": "One record per declared configuration and estimand. Select claims, do not treat them as levels. Null means a field awaits design, not a reported absence. Mark inapplicable fields with a reason. No outcome values are populated.",
+  "claim_vocabulary": [
+    "scientific_output",
+    "feedback_use",
+    "retained_capability",
+    "improver_gain",
+    "recursive_origin"
+  ],
+  "six_step_map": {
+    "state_claim": [
+      "01_claim_and_estimand"
+    ],
+    "map_system_and_inheritance": [
+      "02_system_and_start",
+      "03_inheritance_and_route",
+      "04_evidence_and_uncertainty"
+    ],
+    "choose_comparison_and_unit": [
+      "05_intervention_and_alternatives",
+      "06_information_and_resource_match",
+      "07_method_and_origin_if_claimed",
+      "08_unit_retention_and_scope"
+    ],
+    "protect_development_and_confirmation": [
+      "09_development_and_confirmation"
+    ],
+    "run_and_keep_complete_records": [
+      "10_analysis_and_trajectory",
+      "11_resource_ledger_and_horizon"
+    ],
+    "report_effect_cost_scope_and_correction": [
+      "01_claim_and_estimand",
+      "10_analysis_and_trajectory",
+      "11_resource_ledger_and_horizon",
+      "12_correction_and_responsibility"
+    ]
+  },
+  "fields": {
+    "01_claim_and_estimand": {
+      "selected_claims": [],
+      "target_population": null,
+      "scientific_outcome": null,
+      "contrast": null,
+      "scope": null,
+      "minimum_worthwhile_effect": null
+    },
+    "02_system_and_start": {
+      "system_boundary": null,
+      "artifact_roles": [],
+      "starting_models_knowledge_tools_interfaces": null,
+      "external_and_human_inputs": null,
+      "compatibility_checks_and_repairs": null
+    },
+    "03_inheritance_and_route": {
+      "retained_artifacts": [],
+      "subsequent_consumers": [],
+      "route_description": null,
+      "frozen_persistent_state": null,
+      "allowed_inference_or_online_adaptation": null
+    },
+    "04_evidence_and_uncertainty": {
+      "validation_standard": null,
+      "raw_evidence_and_conditions": null,
+      "interpretation_versions": null,
+      "valid_negative_vs_invalid_vs_unresolved": null,
+      "unresolved_explanations": []
+    },
+    "05_intervention_and_alternatives": {
+      "treatment": null,
+      "comparison_arms": [],
+      "protected_interfaces": null,
+      "identification_assumptions": [],
+      "package_effect_limit": null
+    },
+    "06_information_and_resource_match": {
+      "initial_information": null,
+      "target_answer_exclusions": null,
+      "common_data_track": null,
+      "interactive_track": null,
+      "matched_resource_constraints": [],
+      "unmatched_resources": []
+    },
+    "07_method_and_origin_if_claimed": {
+      "applicability": "not_selected",
+      "absolute_gain_baseline": null,
+      "early_late_compatible_start_contrast": null,
+      "separate_recursive_path_intervention": null,
+      "unidentified_effects": []
+    },
+    "08_unit_retention_and_scope": {
+      "independent_unit": null,
+      "nested_units": [],
+      "assignment_and_blocking": null,
+      "interference_assumptions": null,
+      "repeat_count_rule_before_confirmation": null,
+      "retention_or_transfer_axes": []
+    },
+    "09_development_and_confirmation": {
+      "research_instance_definition": null,
+      "development_access_and_arrival_times": null,
+      "protected_confirmation_access": null,
+      "audit_queries_used_for_selection": [],
+      "checkpoint_selection_rule": null,
+      "claim_stream_error_control": {
+        "applicable": null,
+        "family": null,
+        "criterion": null,
+        "procedure_and_assumptions": null
+      }
+    },
+    "10_analysis_and_trajectory": {
+      "primary_endpoint": null,
+      "secondary_endpoints": [],
+      "stopping_rule": null,
+      "missing_and_failed_outcomes": null,
+      "current_and_archived_best": null,
+      "uncertainty_method": null,
+      "refutation_or_inconclusive_conditions": null
+    },
+    "11_resource_ledger_and_horizon": {
+      "horizon": null,
+      "stages": [
+        "source_acquisition_and_construction",
+        "development",
+        "target_use",
+        "confirmation",
+        "maintenance"
+      ],
+      "ledger": [],
+      "accounting_rule": "Each resource consumption counted once; stage and compute-purpose tags partition totals. Calendar time and equipment-hours are distinct coordinates, not additive duplicates.",
+      "commitments_vs_realized_use": null,
+      "amortization_rule": null,
+      "scalarization_if_used": null
+    },
+    "12_correction_and_responsibility": {
+      "evidence_dependency_map": null,
+      "affected_vs_erroneous_descendants": null,
+      "revalidation_restriction_retraining_withdrawal": null,
+      "physical_recovery_limits": null,
+      "responsible_roles": []
+    }
+  }
+}

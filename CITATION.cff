@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "Please cite the survey when using this companion."
+title: "Reader’s companion to Recursive Self-Improvement for Science: A Survey"
+type: dataset
+authors:
+  - name: RSI for Science contributors
+repository-code: "https://github.com/YuSun-Work/rsi-for-science"
+preferred-citation:
+  type: unpublished
+  title: "Recursive Self-Improvement for Science: A Survey"
+  year: 2026
+  authors:
+    - family-names: Sun
+      given-names: Yu
+    - family-names: Xiao
+      given-names: Chenghao
+    - family-names: Yuan
+      given-names: Chaohao
+    - family-names: Du
+      given-names: Yuhao
+    - family-names: Li
+      given-names: Wenlin
+    - family-names: Lu
+      given-names: Yan
+    - family-names: Cen
+      given-names: Jiacheng
+    - family-names: Li
+      given-names: Sai
+    - family-names: Chen
+      given-names: Run
+    - family-names: Han
+      given-names: Zhiguang
+    - family-names: Hu
+      given-names: Mengshi
+    - family-names: Gan
+      given-names: Yutong
+    - family-names: Ma
+      given-names: Wenzhuo
+    - family-names: Luo
+      given-names: Wei
+    - family-names: Huang
+      given-names: Wenbing
+    - family-names: Bian
+      given-names: Yatao
+    - family-names: Xu
+      given-names: Tingyang
+    - family-names: Dong
+      given-names: Hang
+    - family-names: Rong
+      given-names: Yu
+    - family-names: Chen
+      given-names: Jie
+    - family-names: Liu
+      given-names: Jin
+    - family-names: Wang
+      given-names: Yingqi
+  url: "https://github.com/YuSun-Work/rsi-for-science/blob/2026-12-07/paper/survey.pdf"
