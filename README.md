@@ -1,17 +1,28 @@
-# Recursive Self-Improvement for Science: A Survey
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/masthead/research-loop.png">
+    <img src="assets/masthead/research-loop.gif" alt="RSI for Science. A pulse follows a conceptual feedback path through knowledge (K), capability (C) and the update procedure (U)." width="100%">
+  </picture>
+</p>
 
-[Paper (PDF)](paper/survey.pdf) · [Interactive ARBOR atlas](https://sciaporia.github.io/ai4science-atlas/) · [Paper citation](paper/survey.bib) · [中文](README.zh-CN.md)
+<h1 align="center">Recursive Self-Improvement for Science: A Survey</h1>
 
-A battery laboratory can find a better charging protocol without changing the rule it uses to choose experiments. A later campaign can inherit a better rule. The recursive claim goes one step further. Changes the laboratory made itself improve **how it develops the next rule**. The survey follows these distinctions across seven sciences and asks what experiment would establish each claim. [Opening example, p. 5](paper/survey.pdf#page=5)
+<p align="center"><strong>From automated discovery to learning how to discover</strong></p>
 
-**On this page**　[Papers by field and subfield](#study-directory) · [Mechanisms](#mechanisms) · [Evidence across fields](#evidence) · [Experimental design](#evaluation) · [Bibliography](#bibliography)
+<p align="center">Did the experiment advance scientific knowledge (K), improve a reusable capability (C), or change the procedure that updates that capability (U)?</p>
 
-<a name="what-changes-across-investigations"></a>
+<p align="center">
+  <a href="paper/survey.pdf"><img src="assets/navigation/paper.en.svg" alt="Read the survey PDF" height="32"></a>&nbsp;<a href="https://sciaporia.github.io/ai4science-atlas/"><img src="assets/navigation/atlas.en.svg" alt="Open the interactive ARBOR atlas" height="32"></a>
+  <a href="paper/survey.bib"><img src="assets/navigation/cite.en.svg" alt="Cite the paper in BibTeX" height="32"></a>&nbsp;<a href="README.zh-CN.md"><img src="assets/navigation/language.en.svg" alt="读中文" height="32"></a>
+</p>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/survey-cover.mobile.png">
-  <img src="assets/survey-cover.png" alt="Three objects can change across investigations: scientific knowledge (K), research capability (C), and the procedure that updates it (U)." width="100%">
-</picture>
+<p align="center">
+  <strong><a href="#study-directory">Papers&nbsp;by&nbsp;field</a>&nbsp;&nbsp;&nbsp;<a href="#mechanisms">Mechanisms</a> &nbsp; <a href="#evidence">Evidence&nbsp;map</a>&nbsp;&nbsp;&nbsp;<a href="#evaluation">Evaluation</a></strong>
+</p>
+
+<p align="center">
+  <img src="assets/navigation/scope.en.svg" alt="141 studies, 30 subfields and 35 evidence comparisons" width="348">
+</p>
 
 <a name="explore-the-research-by-field"></a>
 
@@ -447,6 +458,15 @@ Choose a subfield to jump to its papers. Each full title opens the primary sourc
 <a name="mechanisms"></a>
 
 ## Cross-cutting mechanisms
+
+A battery laboratory can find a better charging protocol while continuing to use the same selection rule. Another campaign might inherit a revised rule. Recursion enters the picture when the system’s earlier changes improve the procedure that develops its next rule. [Survey framework, pp. 7–11](paper/survey.pdf#page=7)
+
+<a name="what-changes-across-investigations"></a>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/survey-cover.mobile.png">
+  <img src="assets/survey-cover.png" alt="Three objects can change across investigations: scientific knowledge (K), research capability (C), and the procedure that updates it (U)." width="100%">
+</picture>
 
 The field directory groups papers by scientific problem. Section 3 offers a second way to read them. Identify **the object that changed**, then follow it to the next decision. Two studies can use the same kind of memory and still test different claims. [Mechanisms, pp. 11–13](paper/survey.pdf#page=11)
 

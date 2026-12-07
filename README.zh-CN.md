@@ -1,17 +1,28 @@
-# 科学研究中的递归自我改进
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/masthead/research-loop.png">
+    <img src="assets/masthead/research-loop.gif" alt="RSI for Science 动态刊头。光标沿示意的反馈路径经过科学知识 K、研究能力 C 和更新程序 U。" width="100%">
+  </picture>
+</p>
 
-[论文全文（PDF）](paper/survey.pdf) · [ARBOR 交互图谱](https://sciaporia.github.io/ai4science-atlas/) · [引用论文](paper/survey.bib) · [English](README.md)
+<h1 align="center">科学研究的递归自我改进</h1>
 
-电池实验室可以在快充实验中找到更好的充电方案，同时沿用原来的实验选择规则。下一轮研究也可能继承一条更好的规则。递归改进的主张更进一步。实验室先前自行做出的修改，改善了它**开发下一条规则的方法**。综述围绕这三种变化，考察七个学科分别拿出了什么证据，又需要什么实验才能区分它们。[论文开篇，第 5 页](paper/survey.pdf#page=5)
+<p align="center"><strong>从自动化发现到学会如何发现</strong></p>
 
-**本页导航**　[按领域和子方向查论文](#study-directory) · [方法如何改变](#mechanisms) · [跨学科证据](#evidence) · [实验设计](#evaluation) · [书目与引用](#bibliography)
+<p align="center">一轮实验究竟改变了什么？是科学知识（K）、下一轮可复用的研究能力（C），还是更新这种能力的程序（U）？</p>
 
-<a name="一项研究能给下一项研究留下什么"></a>
+<p align="center">
+  <a href="paper/survey.pdf"><img src="assets/navigation/paper.zh.svg" alt="阅读综述 PDF" height="32"></a>&nbsp;<a href="https://sciaporia.github.io/ai4science-atlas/"><img src="assets/navigation/atlas.zh.svg" alt="打开 ARBOR 交互图谱" height="32"></a>
+  <a href="paper/survey.bib"><img src="assets/navigation/cite.zh.svg" alt="获取论文 BibTeX 引用" height="32"></a>&nbsp;<a href="README.md"><img src="assets/navigation/language.zh.svg" alt="Read in English" height="32"></a>
+</p>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/survey-cover.zh-CN.mobile.png">
-  <img src="assets/survey-cover.zh-CN.png" alt="一次研究可以改变科学知识 K、研究能力 C，或改变更新研究能力的程序 U。" width="100%">
-</picture>
+<p align="center">
+  <strong><a href="#study-directory">按领域查论文</a>&nbsp;&nbsp;&nbsp;<a href="#mechanisms">改进机制</a> &nbsp; <a href="#evidence">证据图谱</a>&nbsp;&nbsp;&nbsp;<a href="#evaluation">实验评估</a></strong>
+</p>
+
+<p align="center">
+  <img src="assets/navigation/scope.zh.svg" alt="141 项研究、30 个子方向、35 个证据比较" width="348">
+</p>
 
 <a name="按研究领域查阅"></a>
 
@@ -447,6 +458,15 @@ ARBOR 收录的 **141 项研究**在这里各按一个主领域列出。前七�
 <a name="mechanisms"></a>
 
 ## 跨学科的方法分类
+
+电池实验室可以在沿用同一条实验选择规则的同时找到更好的快充方案。下一轮研究也可能继承一条修改过的规则。要进一步检验递归改进，需要追踪系统先前做出的修改，看它是否改善了开发下一条规则的程序。[概念框架，第 7–11 页](paper/survey.pdf#page=7)
+
+<a name="一项研究能给下一项研究留下什么"></a>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/survey-cover.zh-CN.mobile.png">
+  <img src="assets/survey-cover.zh-CN.png" alt="一次研究可以改变科学知识 K、研究能力 C，或改变更新研究能力的程序 U。" width="100%">
+</picture>
 
 上面的文献按科学问题归类。论文第 3 节提供了另一条读法：先找出**被修改的对象**，再追踪哪一次后续决策用到了它。同样写着“记忆”或“反馈”的两篇研究，实际检验的可能是两种不同的主张。[机制，第 11–13 页](paper/survey.pdf#page=11)
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="32" viewBox="0 0 70 32" role="img" aria-labelledby="label">
+  <title id="label">Cite</title>
+  <rect x="0.5" y="0.5" width="69" height="31" rx="8" fill="#f5f8f7" stroke="#aebfb9"/>
+  <g transform="translate(10.5 6.5)" color="#39705f" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3.3 11.4c-.1-3.2 1.4-5.5 4.4-7.1l.8 1.3c-1.9 1.2-2.9 2.5-3.1 4h2.9v5.1h-5z M10.5 11.4c-.1-3.2 1.4-5.5 4.4-7.1l.8 1.3c-1.9 1.2-2.9 2.5-3.1 4h2.9v5.1h-5z" stroke="none" fill="currentColor"/>
+  </g>
+  <text x="32" y="20.8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#193e38">Cite</text>
+</svg>
