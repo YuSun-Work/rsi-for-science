@@ -26,4 +26,4 @@ Each row pairs a section of the [survey](../paper/survey.pdf) with a concrete qu
 
 ## Use the collection
 
-Browse by field in the [137-study ARBOR index](atlas-index.md), or follow a claim through its comparison, evidence and scope in the [worked evidence notes](evidence.md). To design a study, copy the [fillable JSON protocol](evaluation-template.json) and work through its six steps with §13 of the [survey](../paper/survey.pdf).
+Browse by field in the [141-study ARBOR index](atlas-index.md), or follow a claim through its comparison, evidence and scope in the [worked evidence notes](evidence.md). To design a study, copy the [fillable JSON protocol](evaluation-template.json) and work through its six steps with §13 of the [survey](../paper/survey.pdf). The [A-Lab reporting example](alab-report.json) shows how to record an observed result and its unresolved fields. [December edition notes](../docs/edition-notes.md) connect the eleven additions to specific research questions.

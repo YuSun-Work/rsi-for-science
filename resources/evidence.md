@@ -47,4 +47,4 @@ The survey project supplies a [fillable evaluation protocol](evaluation-template
 5. Preserve whole runs, stopping decisions, failures, costs and incomplete observations.
 6. Report the effect and its uncertainty, the scope of the evidence and the consequences of a later correction.
 
-The template retains its original 2 November 2026 literature cutoff. The article’s targeted literature update runs through 3 December 2026.
+The [worked A-Lab reporting record](alab-report.json) uses the same fields for a retrospective reading of the published correction. It attributes the reassessment to the authors, records which samples they evaluated and explains missing values. The template retains its original 2 November 2026 literature cutoff. The article’s targeted literature update runs through 3 December 2026.

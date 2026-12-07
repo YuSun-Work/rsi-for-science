@@ -1,0 +1,228 @@
+{
+  "schema": "scientific-evaluation-protocol-v1",
+  "status": "retrospective_report_extraction_not_replication",
+  "literature_cutoff": "2026-11-02",
+  "prepared": "2026-11-11",
+  "protocol_id": "ALAB-CORRECTION-REPORT-EXAMPLE",
+  "instructions": "Worked S6 reporting example from the author correction. Not a prospective protocol, new experiment, independent phase analysis, or complete account of the original campaign. Unknown values remain null and have typed reasons below.",
+  "claim_vocabulary": [
+    "scientific_output",
+    "feedback_use",
+    "retained_capability",
+    "improver_gain",
+    "recursive_origin"
+  ],
+  "six_step_map": {
+    "state_claim": [
+      "01_claim_and_estimand"
+    ],
+    "map_system_and_inheritance": [
+      "02_system_and_start",
+      "03_inheritance_and_route",
+      "04_evidence_and_uncertainty"
+    ],
+    "choose_comparison_and_unit": [
+      "05_intervention_and_alternatives",
+      "06_information_and_resource_match",
+      "07_method_and_origin_if_claimed",
+      "08_unit_retention_and_scope"
+    ],
+    "protect_development_and_confirmation": [
+      "09_development_and_confirmation"
+    ],
+    "run_and_keep_complete_records": [
+      "10_analysis_and_trajectory",
+      "11_resource_ledger_and_horizon"
+    ],
+    "report_effect_cost_scope_and_correction": [
+      "01_claim_and_estimand",
+      "10_analysis_and_trajectory",
+      "11_resource_ledger_and_horizon",
+      "12_correction_and_responsibility"
+    ]
+  },
+  "fields": {
+    "01_claim_and_estimand": {
+      "selected_claims": [
+        "scientific_output"
+      ],
+      "target_population": "The 40 reported successful syntheses assessed in the correction",
+      "scientific_outcome": "36 confirmed and four inconclusive after manual reanalysis",
+      "contrast": "Change in evidential status of earlier phase assignments, not a randomized learning contrast",
+      "scope": "Author correction, Nature 650 E1, 2026; one reanalysis of archived evidence",
+      "minimum_worthwhile_effect": null
+    },
+    "02_system_and_start": {
+      "system_boundary": "Post-publication assessment of A-Lab diffraction-based phase assignments",
+      "artifact_roles": [
+        "Corrected phase labels as K; later C/U consequences are not evaluated here"
+      ],
+      "starting_models_knowledge_tools_interfaces": "Archived patterns and earlier assignments; full downstream model state not specified in the notice",
+      "external_and_human_inputs": "Authors performed manual reanalysis; post-publication peer review reported",
+      "compatibility_checks_and_repairs": null
+    },
+    "03_inheritance_and_route": {
+      "retained_artifacts": [
+        "Corrected public labels and associated article/SI revisions"
+      ],
+      "subsequent_consumers": [
+        "Readers and downstream users; actual downstream capability repair not measured"
+      ],
+      "route_description": "Publication correction, external to the reported autonomous loop",
+      "frozen_persistent_state": "Existing experimental records; interpretation revised",
+      "allowed_inference_or_online_adaptation": "No online system-learning test in this example"
+    },
+    "04_evidence_and_uncertainty": {
+      "validation_standard": "Manual phase-assignment reanalysis as described by authors; raw patterns not independently reanalysed here",
+      "raw_evidence_and_conditions": "Existing diffraction evidence; one-page notice links corrected article and SI",
+      "interpretation_versions": "Original article (2023), independent critique (2024), author correction online19 Jan2026 are separate",
+      "valid_negative_vs_invalid_vs_unresolved": "Four assignments are inconclusive, not demonstrated absence of synthesis; 36 are author-confirmed",
+      "unresolved_explanations": [
+        "No independent resynthesis or new phase analysis in this review"
+      ]
+    },
+    "05_intervention_and_alternatives": {
+      "treatment": "Reinterpretation of archived outcomes",
+      "comparison_arms": [
+        "Earlier assignments",
+        "Authors revised assignments"
+      ],
+      "protected_interfaces": "Not an automated-learning ablation",
+      "identification_assumptions": [
+        "Counts summarize the reassessed set; not a population estimate from randomized campaigns"
+      ],
+      "package_effect_limit": "No inference to automatic correction or an improved improver"
+    },
+    "06_information_and_resource_match": {
+      "initial_information": "Published original assignments and archived characterization",
+      "target_answer_exclusions": "Not a held-out model-development comparison",
+      "common_data_track": "Same archived scientific evidence reassessed; not a comparison of learning procedures",
+      "interactive_track": "Not applicable: no new adaptive acquisition in this extraction",
+      "matched_resource_constraints": [],
+      "unmatched_resources": [
+        "Manual reanalysis and review costs not extracted from notice"
+      ]
+    },
+    "07_method_and_origin_if_claimed": {
+      "applicability": "not_applicable_scientific_output_only",
+      "absolute_gain_baseline": null,
+      "early_late_compatible_start_contrast": null,
+      "separate_recursive_path_intervention": null,
+      "unidentified_effects": [
+        "Downstream retained-capability benefit",
+        "Improver gain",
+        "Recursive-path attribution"
+      ]
+    },
+    "08_unit_retention_and_scope": {
+      "independent_unit": "One post-publication reanalysis, not repeated learning histories",
+      "nested_units": [
+        "40 assessed assignments:36 confirmed,4 inconclusive"
+      ],
+      "assignment_and_blocking": "Not a randomized assignment design",
+      "interference_assumptions": "No inter-arm effect is estimated",
+      "repeat_count_rule_before_confirmation": "Not applicable to retrospective count extraction",
+      "retention_or_transfer_axes": []
+    },
+    "09_development_and_confirmation": {
+      "research_instance_definition": "Reported phase assignment",
+      "development_access_and_arrival_times": "Notice describes post-publication manual reanalysis; full access history not reconstructed",
+      "protected_confirmation_access": "Peer review of correction is reported; a protected learning-audit design is not claimed",
+      "audit_queries_used_for_selection": [],
+      "checkpoint_selection_rule": "Not applicable; no checkpoint comparison",
+      "claim_stream_error_control": {
+        "applicable": false,
+        "family": null,
+        "criterion": null,
+        "procedure_and_assumptions": null
+      }
+    },
+    "10_analysis_and_trajectory": {
+      "primary_endpoint": "Counts of reassessed assignment statuses (36 confirmed/40 assessed;4 inconclusive)",
+      "secondary_endpoints": [
+        "Clarified novelty scope"
+      ],
+      "stopping_rule": "Not a prospective repeated-learning experiment",
+      "missing_and_failed_outcomes": "Retain inconclusive assignments; do not replace by failed-synthesis labels",
+      "current_and_archived_best": "Not a system-learning trajectory",
+      "uncertainty_method": "Reported status counts; no confidence interval inferred for a wider population",
+      "refutation_or_inconclusive_conditions": "Notice supports the stated revision, not independent correctness of every phase label"
+    },
+    "11_resource_ledger_and_horizon": {
+      "horizon": "Post-publication revision; no controlled learning horizon",
+      "stages": [
+        "source_acquisition_and_construction",
+        "development",
+        "target_use",
+        "confirmation",
+        "maintenance"
+      ],
+      "ledger": [],
+      "accounting_rule": "Each resource consumption counted once; stage and compute-purpose tags partition totals. Calendar time and equipment-hours are distinct coordinates, not additive duplicates.",
+      "commitments_vs_realized_use": "Reanalysis resource consumption not extracted",
+      "amortization_rule": "Not applicable to this bounded output record",
+      "scalarization_if_used": "None"
+    },
+    "12_correction_and_responsibility": {
+      "evidence_dependency_map": "Corrected source labels point to potentially affected downstream objects; those dependencies were not audited here",
+      "affected_vs_erroneous_descendants": "Affected objects require review; correction does not prove all descendants wrong",
+      "revalidation_restriction_retraining_withdrawal": "Prospective maintenance actions, not reported automatic repair",
+      "physical_recovery_limits": "Reinterpretation does not constitute resynthesis",
+      "responsible_roles": [
+        "Authors: correction and manual reanalysis",
+        "Review: bounded extraction, not independent phase validation"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source_key": "alabcorrection",
+      "version": "Author Correction, 19 January 2026",
+      "locator": "Correction notice, p. 1",
+      "url": "https://doi.org/10.1038/s41586-025-09992-y",
+      "scope": "Author-reported reanalysis of the original samples."
+    }
+  ],
+  "missing": [
+    {
+      "field": "fields.01_claim_and_estimand.minimum_worthwhile_effect",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.02_system_and_start.compatibility_checks_and_repairs",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.07_method_and_origin_if_claimed.absolute_gain_baseline",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.07_method_and_origin_if_claimed.early_late_compatible_start_contrast",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.07_method_and_origin_if_claimed.separate_recursive_path_intervention",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.09_development_and_confirmation.claim_stream_error_control.family",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.09_development_and_confirmation.claim_stream_error_control.criterion",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    },
+    {
+      "field": "fields.09_development_and_confirmation.claim_stream_error_control.procedure_and_assumptions",
+      "kind": "not_applicable",
+      "reason": "No controlled improvement, compatible-start, or scientific-claim-stream test is claimed by this bounded retrospective extraction."
+    }
+  ]
+}

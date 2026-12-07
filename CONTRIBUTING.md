@@ -1,26 +1,32 @@
 # Contributing to the survey companion
 
-A useful contribution helps a reader verify a claim about scientific discovery or about the researcher that produced it. [Open an issue](https://github.com/YuSun-Work/rsi-for-science/issues/new/choose) to suggest a change, or edit the relevant Markdown file and open a pull request.
+A contribution helps a reader verify a claim about a scientific result or the researcher that produced it. You can suggest a study, correct an interpretation, or explain why two studies deserve to be compared. [Open an issue](https://github.com/YuSun-Work/rsi-for-science/issues/new/choose) or propose an edit in a pull request.
 
-## Correct an entry
+## Suggest or correct a study
 
-Identify the entry, manuscript section, or passage. Link the primary source and give the version, figure, table, or page that supports the correction. If a result changed after publication, distinguish the original finding, the later interpretation, and which conclusions depend on the change. Link the correction alongside the original.
+1. **Identify the record.** Give the title, year, primary field and DOI, publisher URL or versioned preprint. Check the [catalog](resources/atlas-index.md) for another version of the same work.
+2. **Name the observation.** Identify the result and the figure, table, page or section that supports it. For a correction, preserve the original source and link the correcting publication.
+3. **Follow the method.** Describe what a subsequent investigation could inherit, who used it, where it was tested, and the conditions under which the comparison holds.
+4. **Explain the comparison.** If proposing a new pair, name the two studies and the scientific question that connects them. A measured result, a traced decision, and a proposed experiment have different evidential status. [Claim definitions and examples](docs/evidence-map.md)
 
-## Suggest a study
+For example, a battery campaign can show that early estimates influenced which protocol was tested next. Evidence for a better *selection rule* would also need a later campaign using the revised rule and a comparable starting point. State which experiment the authors report. [Example study record](resources/fields/energy.md#study-battery-optimization)
 
-1. Give the title, year, primary field, and a DOI, publisher URL, or versioned preprint.
-2. Describe the scientific outcome or the decision that changed. For a claim of retained capability, name what persisted, who used it next, and on which fresh task it was tested.
-3. Identify the comparison. For example, two systems might reach different terminal scores, or two update procedures might teach copies of the same starting researcher. State which comparison the authors actually ran and where to find it.
-4. Suggest a place for the entry in the [selected readings](resources/README.md), with one sentence explaining what a reader can learn from the study. Check the [atlas index](resources/atlas-index.md) for an existing record or an earlier version.
+## Edit the catalog
+
+[The JSON catalog](data/catalog.json) is the source for the English and Chinese field guides. Edit a study there and keep its ID stable. Include both language versions of the contribution, retained object and evidence boundary. A comparison references two study IDs and supplies a bilingual explanation. The [data guide](data/README.md) gives a query you can run locally.
+
+Regenerate the pages with Python 3.9 or later, inspect the resulting Markdown diff, and run the same checks used on pull requests.
+
+```sh
+python3 scripts/build_catalog.py
+python3 scripts/build_catalog.py --check
+python3 scripts/check_links.py
+```
+
+The generator checks references between studies and renders the catalog. The link checker checks repository paths and section anchors. Open any external publication or code links you change and confirm that they identify the cited version. A working URL alone cannot verify an interpretation.
 
 ## Keep editions traceable
 
-The [paper PDF](paper/survey.pdf), its [reference library](paper/references.bib), and the printed page numbers in the [reading guide](docs/reading-guide.md) refer to the same manuscript. When updating the manuscript, check those three together and update the citation files if the byline or publication record changes. Papers added to the reading list after an edition can carry their own source and date.
+The [manuscript](paper/survey.pdf), its [242-entry bibliography](paper/references.bib) and the page numbers in the [reading guide](docs/reading-guide.md) belong to one edition. When changing the manuscript, verify its section numbers and byline, and update the citation files if the publication record changes.
 
-The nine-branch index records a dated ARBOR snapshot. When importing a new edition, record the snapshot date and scope, keep one row per study, and update the counts and dates in both repository overviews. For an interactive atlas change, use the [website repository](https://github.com/SciAporia/ai4science-atlas).
-
-Preview the changed Markdown on GitHub and open the primary links you edited. Run the same internal navigation check as the pull-request workflow from the repository root using Python 3.9 or later.
-
-```sh
-python3 scripts/check_links.py
-```
+When adding an atlas edition, update its date and the [reading notes](docs/edition-notes.md), describe additions and corrections, and reconcile the counts in both repository overviews. Preserve the original evidence and the source of a subsequent reassessment. [A-Lab correction example](resources/evidence.md) · [Website repository](https://github.com/SciAporia/ai4science-atlas)

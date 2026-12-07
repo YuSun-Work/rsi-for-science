@@ -2,6 +2,8 @@
 
 A laboratory can test a promising charging protocol on fifty fresh cells and still have observed only one search that found it. This is the puzzle that opens §2. To read the survey, pick a scientific result you care about and ask what a second investigation could inherit from the first. [Survey PDF](../paper/survey.pdf) · [Resource index](../resources/README.md) · [Repository overview](../README.md)
 
+The [evidence map](evidence-map.md) opens each comparison in Figure 13, and the [evaluation guide](evaluating-rsi.md) works through common starting states, independent confirmation and replication.
+
 ## Choose a route
 
 | If you want to… | Read in this order | Question to take with you |
