@@ -250,9 +250,9 @@
 
 <a name="study-molrsi"></a>
 
-### MolRSI
+### MoLRSI
 
-2026 · [Molrsi: A recursive self-improving ai agent for molecular discovery](https://arxiv.org/abs/2610.39714v2) · [English](../../fields/chemistry.md#study-molrsi)
+2026 · [MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery](https://arxiv.org/abs/2610.39714v2) · [English](../../fields/chemistry.md#study-molrsi)
 
 用解法、修订与执行记忆指导预测工作流搜索；等目标搜索预算的对照支持经验包的跨任务收益。
 

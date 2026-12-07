@@ -11,8 +11,8 @@ FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 HEADING = re.compile(r"^ {0,3}#{1,6}\s+(.+?)(?:\s+#+)?\s*$")
 INLINE = re.compile(r"\]\(\s*(?:<([^>]+)>|((?:[^\s()]+|\([^()\s]*\))+))")
 DEFINITION = re.compile(r"^ {0,3}\[[^\]]+\]:\s*(?:<([^>]+)>|(\S+))")
-HTML_TAG = re.compile(r"<(?:a|img)\b[^>]*>", re.I)
-ATTRIBUTE = re.compile(r'\b(href|src|id|name)\s*=\s*(["\'])(.*?)\2', re.I)
+HTML_TAG = re.compile(r"<(?:a|img|source)\b[^>]*>", re.I)
+ATTRIBUTE = re.compile(r'\b(href|src|srcset|id|name)\s*=\s*(["\'])(.*?)\2', re.I)
 
 
 def read_markdown(file):
@@ -50,6 +50,11 @@ def read_markdown(file):
             for attribute, _, value in ATTRIBUTE.findall(tag):
                 if attribute.lower() in {"name", "id"}:
                     anchors.add(unescape(value))
+                elif attribute.lower() == "srcset":
+                    for candidate in value.split(","):
+                        parts = candidate.split()
+                        if parts:
+                            links.append((number, parts[0]))
                 else:
                     links.append((number, value))
     return anchors, links

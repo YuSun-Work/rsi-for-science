@@ -13,7 +13,7 @@ For example, a battery campaign can show that early estimates influenced which p
 
 ## Edit the catalog
 
-[The JSON catalog](data/catalog.json) is the source for the English and Chinese field guides. Edit a study there and keep its ID stable. Include both language versions of the contribution, retained object and evidence boundary. A comparison references two study IDs and supplies a bilingual explanation. The [data guide](data/README.md) gives a query you can run locally.
+[The JSON catalog](data/catalog.json) supplies the paper directory in both READMEs and the English and Chinese field guides. A study belongs to one primary field and one named subfield. Edit a study there and keep its ID stable. Include both language versions of the contribution, retained object and evidence boundary. A comparison references two study IDs and supplies a bilingual explanation. The [data guide](data/README.md) gives a query you can run locally.
 
 Regenerate the pages with Python 3.9 or later, inspect the resulting Markdown diff, and run the same checks used on pull requests.
 
@@ -23,7 +23,7 @@ python3 scripts/build_catalog.py --check
 python3 scripts/check_links.py
 ```
 
-The generator checks references between studies and renders the catalog. The link checker checks repository paths and section anchors. Open any external publication or code links you change and confirm that they identify the cited version. A working URL alone cannot verify an interpretation.
+The generator also updates the section between the study-directory markers in both READMEs. The surrounding narrative can be edited directly. The link checker checks repository paths and section anchors. Open any external publication or code links you change and confirm that they identify the cited version. A working URL alone cannot verify an interpretation.
 
 ## Keep editions traceable
 

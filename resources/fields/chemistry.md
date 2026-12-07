@@ -250,9 +250,9 @@ Related fields · [Life sciences](bio.md), [Scientific agents](agents.md)
 
 <a name="study-molrsi"></a>
 
-### MolRSI
+### MoLRSI
 
-2026 · [Molrsi: A recursive self-improving ai agent for molecular discovery](https://arxiv.org/abs/2610.39714v2) · [中文](../zh/fields/chemistry.md#study-molrsi)
+2026 · [MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery](https://arxiv.org/abs/2610.39714v2) · [中文](../zh/fields/chemistry.md#study-molrsi)
 
 Uses solution, refinement and execution memory to guide predictive workflow search; matched target-search comparisons support transfer of the experience bundle.
 

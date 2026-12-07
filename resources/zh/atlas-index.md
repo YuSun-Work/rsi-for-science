@@ -51,7 +51,7 @@
 | 2022 | [ProteinMPNN](fields/bio.md#study-proteinmpnn) | [Robust deep learning-based protein sequence design using ProteinMPNN](https://doi.org/10.1126/science.add2187) |
 | 2021 | [AlphaFold 2](fields/bio.md#study-alphafold2) | [Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2) |
 | 2021 | [Enformer](fields/bio.md#study-enformer) | [Effective gene expression prediction from sequence by integrating long-range interactions](https://doi.org/10.1038/s41592-021-01252-x) |
-| 2021 | [RoseTTAFold](fields/bio.md#study-rosettafold) | [Accurate prediction of protein structures and interactions using a 3-track neural network](https://doi.org/10.1126/science.abj8754) |
+| 2021 | [RoseTTAFold](fields/bio.md#study-rosettafold) | [Accurate prediction of protein structures and interactions using a three-track neural network](https://doi.org/10.1126/science.abj8754) |
 | 2020 | [AlphaFold · CASP13](fields/bio.md#study-alphafold1) | [Improved protein structure prediction using potentials from deep learning](https://doi.org/10.1038/s41586-019-1923-7) |
 | 2019 | [scGen](fields/bio.md#study-scgen) | [scGen predicts single-cell perturbation responses](https://doi.org/10.1038/s41592-019-0494-8) |
 
@@ -61,7 +61,7 @@
 | ---: | --- | --- |
 | 2026 | [ADMET-EvO](fields/chemistry.md#study-admet-evo) | [ADMET-EvO: a self-evolving scientific agent for sustained research across heterogeneous tasks](https://arxiv.org/abs/2609.10121v2) |
 | 2026 | [Color formulation testbed](fields/chemistry.md#study-color-formulation-testbed) | [A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task](https://arxiv.org/abs/2611.11690v1) |
-| 2026 | [MolRSI](fields/chemistry.md#study-molrsi) | [Molrsi: A recursive self-improving ai agent for molecular discovery](https://arxiv.org/abs/2610.39714v2) |
+| 2026 | [MoLRSI](fields/chemistry.md#study-molrsi) | [MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery](https://arxiv.org/abs/2610.39714v2) |
 | 2024 | [ChemCrow](fields/chemistry.md#study-chemcrow) | [Augmenting large language models with chemistry tools](https://doi.org/10.1038/s42256-024-00832-8) |
 | 2023 | [Coscientist](fields/chemistry.md#study-coscientist) | [Autonomous chemical research with large language models](https://doi.org/10.1038/s41586-023-06792-0) |
 | 2023 | [Molecular discovery loop](fields/chemistry.md#study-koscher) | [Autonomous, multiproperty-driven molecular discovery: From predictions to measurements and back](https://doi.org/10.1126/science.adi1407) |
@@ -176,19 +176,19 @@
 | 年份 | 研究解读 | 一手文献 |
 | ---: | --- | --- |
 | 2026 | [ASPIRE](fields/robotics.md#study-aspire) | [ASPIRE: Agentic /Skills Discovery for Robotics](https://arxiv.org/abs/2607.00272v2) |
-| 2026 | [ENPIRE](fields/robotics.md#study-enpire) | [ENPIRE: Agentic robot policy self-improvement in the real world](https://arxiv.org/abs/2606.19980v2) |
+| 2026 | [ENPIRE](fields/robotics.md#study-enpire) | [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980v2) |
 | 2024 | [AutoRT](fields/robotics.md#study-autort) | [AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents](https://arxiv.org/abs/2401.12963) |
-| 2024 | [DrEureka](fields/robotics.md#study-dreureka) | [DrEureka: Language model guided sim-to-real transfer](https://arxiv.org/abs/2406.01967v1) |
-| 2024 | [Eureka](fields/robotics.md#study-eureka) | [Eureka: Human-level reward design via coding large language models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) |
+| 2024 | [DrEureka](fields/robotics.md#study-dreureka) | [DrEureka: Language Model Guided Sim-To-Real Transfer](https://arxiv.org/abs/2406.01967v1) |
+| 2024 | [Eureka](fields/robotics.md#study-eureka) | [Eureka: Human-Level Reward Design via Coding Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) |
 | 2024 | [Octo](fields/robotics.md#study-octo) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) |
 | 2024 | [π₀](fields/robotics.md#study-pi0) | [π₀: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164v1) |
 | 2023 | [ALOHA / ACT](fields/robotics.md#study-aloha) | [Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](https://arxiv.org/abs/2304.13705) |
 | 2023 | [Open X-Embodiment](fields/robotics.md#study-open-x-embodiment) | [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://arxiv.org/abs/2310.08864) |
-| 2023 | [RoboCat](fields/robotics.md#study-robocat) | [RoboCat: A self-improving generalist agent for robotic manipulation](https://arxiv.org/abs/2306.11706v2) |
+| 2023 | [RoboCat](fields/robotics.md#study-robocat) | [RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation](https://arxiv.org/abs/2306.11706v2) |
 | 2023 | [RT-2](fields/robotics.md#study-rt2) | [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](https://arxiv.org/abs/2307.15818) |
 | 2022 | [RT-1](fields/robotics.md#study-rt1) | [RT-1: Robotics Transformer for Real-World Control at Scale](https://arxiv.org/abs/2212.06817) |
 | 2015 | [Eve](fields/robotics.md#study-eve) | [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) |
-| 2009 | [Robot Scientist · Adam](fields/robotics.md#study-robot-scientist) | [The automation of science](https://doi.org/10.1126/science.1165620) |
+| 2009 | [Robot Scientist · Adam](fields/robotics.md#study-robot-scientist) | [The Automation of Science](https://doi.org/10.1126/science.1165620) |
 | 2004 | [Robot Scientist · 2004](fields/robotics.md#study-robot-scientist-2004) | [Functional genomic hypothesis generation and experimentation by a robot scientist](https://www.nature.com/articles/nature02236) |
 
 ### 科学智能体

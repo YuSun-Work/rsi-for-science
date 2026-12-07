@@ -1,4 +1,4 @@
-"""Render the Markdown literature index and field guides from data/catalog.json."""
+"""Render the homepage directories, literature indexes and field guides from the catalog."""
 
 import argparse
 import json
@@ -12,6 +12,9 @@ from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKER = "<!-- Generated from data/catalog.json by scripts/build_catalog.py. -->"
+HOME_START = "<!-- BEGIN STUDY DIRECTORY -->"
+HOME_END = "<!-- END STUDY DIRECTORY -->"
+CROSS_FIELD = {"robotics", "agents"}
 
 
 def index_by_id(records, label):
@@ -28,6 +31,10 @@ def validate(catalog):
     date.fromisoformat(catalog["edition"])
     fields = index_by_id(catalog["fields"], "field")
     topics = {key: index_by_id(field["topics"], "topic") for key, field in fields.items()}
+    for key, field_topics in topics.items():
+        for topic in field_topics.values():
+            if any(not topic.get("label", {}).get(lang, "").strip() for lang in ("en", "zh")):
+                raise ValueError(f"{key}/{topic['id']}: missing bilingual subfield label")
     studies = index_by_id(catalog["studies"], "study")
     for key, study in studies.items():
         if study["field"] not in topics or study["topic"] not in topics[study["field"]]:
@@ -154,7 +161,9 @@ def render_field(field, studies, all_studies, comparisons, fields, lang):
     w = TEXT[lang]
     root = "../../" if lang == "en" else "../../../"
     key = field["id"]
-    fig = f"fields/{key}.png" if key != "agents" else "common-start.png"
+    fig = f"fields/{key}.png"
+    if key == "agents":
+        fig = "common-start.zh-CN.png" if lang == "zh" else "common-start.png"
     other_file = f"{w['switch_field']}{key}.md"
     survey_label = w["section"].format(section=field["survey_section"], page=field["survey_page"])
     links = [f"[{w['all_fields']}](../atlas-index.md)", f"[{w['map']}]({root}docs/evidence-map.md)",
@@ -214,6 +223,88 @@ def render_field(field, studies, all_studies, comparisons, fields, lang):
     return "\n".join(lines)
 
 
+HOME_COPY = {
+    "en": {
+        "heading": "Literature by field and subfield",
+        "intro": "The **{n} studies in the ARBOR catalog** are grouped by their primary field. "
+                 "The first seven fields follow the scientific domains of the survey. "
+                 "Two cross-disciplinary collections cover robotics and automated laboratories, and scientific agents. "
+                 "The manuscript’s [242 references](paper/references.bib) also cover its foundations, methodology and research agenda.",
+        "instructions": "Choose a subfield to jump to its papers. Each full title opens the primary source. "
+                        "The short name opens our notes on what carried forward and how it was tested.",
+        "field_head": "Field", "topic_head": "Subfields", "cross": "Cross-disciplinary",
+        "count": "{n} studies", "guide": "Annotated field guide", "top": "Back to all fields",
+        "paper": "Year, study and paper", "finding": "Contribution",
+    },
+    "zh": {
+        "heading": "按领域与子方向查阅文献",
+        "intro": "ARBOR 收录的 **{n} 项研究**在这里各按一个主领域列出。前七个领域对应综述讨论的七个学科，"
+                 "另设“机器人与自动化实验室”和“科学智能体”两个跨学科分支。论文的[242 条参考文献](paper/references.bib)还涵盖理论基础、评估方法和研究议程。",
+        "instructions": "点击子方向即可跳到对应论文。论文全名链接至原文，研究简称链接至中文解读，可查看研究保留了什么，以及作者怎样检验其价值。",
+        "field_head": "领域", "topic_head": "子方向", "cross": "跨学科",
+        "count": "{n} 项研究", "guide": "领域详解", "top": "返回领域总览",
+        "paper": "年份、研究与论文", "finding": "主要贡献",
+    },
+}
+
+
+def render_home_catalog(catalog, lang):
+    w = HOME_COPY[lang]
+    groups = defaultdict(list)
+    for study in catalog["studies"]:
+        groups[(study["field"], study["topic"])].append(study)
+    lines = [
+        '<a name="study-directory"></a>', "", f"## {w['heading']}", "",
+        w["intro"].format(n=len(catalog["studies"])), "", w["instructions"], "",
+        f"| {w['field_head']} | {w['topic_head']} |", "| --- | --- |",
+    ]
+    for field in catalog["fields"]:
+        key = field["id"]
+        field_link = f"[{field['name'][lang]}](#field-{key})"
+        if key in CROSS_FIELD:
+            field_link += f" · {w['cross']}"
+        topics = " · ".join(
+            f"[{topic['label'][lang]}](#subfield-{key}-{topic['id']})" for topic in field["topics"]
+        )
+        lines.append(f"| {field_link} | {topics} |")
+
+    for field in catalog["fields"]:
+        key = field["id"]
+        guide = f"{TEXT[lang]['dir']}/fields/{key}.md"
+        count = sum(len(groups[key, topic["id"]]) for topic in field["topics"])
+        lines.extend([
+            "", f'<a name="field-{key}"></a>', "", f"### {field['name'][lang]}", "",
+            f"{w['count'].format(n=count)} · [{w['guide']}]({guide}) · [{w['top']}](#study-directory)",
+        ])
+        for topic in field["topics"]:
+            group_id = topic["id"]
+            lines.extend([
+                "", f'<a name="subfield-{key}-{group_id}"></a>', "",
+                f"#### {topic['label'][lang]}", "",
+                f"| {w['paper']} | {w['finding']} |", "| --- | --- |",
+            ])
+            for study in by_year(groups[key, group_id]):
+                anchor = f'<a name="paper-{study["id"]}"></a>'
+                note = study_link(study, f"{TEXT[lang]['dir']}/fields/")
+                title = source_link(study, TEXT[lang])
+                citation = f"{anchor}{study['year']} · **{note}**<br>{title}"
+                # A vertical bar in a title or note is literal text inside a Markdown table.
+                citation = citation.replace("|", "\\|")
+                finding = study["contribution"][lang].replace("|", "\\|")
+                lines.append(f"| {citation} | {finding} |")
+    return "\n".join(lines)
+
+
+def replace_home_catalog(document, directory, filename):
+    lines = document.splitlines(keepends=True)
+    markers = [(i, line.rstrip("\r\n")) for i, line in enumerate(lines)
+               if line.rstrip("\r\n") in (HOME_START, HOME_END)]
+    if [marker for _, marker in markers] != [HOME_START, HOME_END]:
+        raise ValueError(f"{filename}: expected one study directory enclosed by its start and end markers")
+    start, end = markers[0][0], markers[1][0]
+    return "".join(lines[:start + 1]) + "\n" + directory + "\n\n" + "".join(lines[end:])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="report generated pages that are missing or out of date")
@@ -225,6 +316,9 @@ def main():
         groups[study["field"]].append(study)
     pages = {}
     for lang, words in TEXT.items():
+        home = words["home"]
+        document = (ROOT / home).read_text(encoding="utf-8")
+        pages[home] = replace_home_catalog(document, render_home_catalog(catalog, lang), home)
         folder = words["dir"]
         pages[f"{folder}/atlas-index.md"] = render_index(catalog, fields, groups, lang)
         for key, field in fields.items():

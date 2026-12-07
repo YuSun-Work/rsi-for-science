@@ -88,7 +88,7 @@ Compare with [AlphaFold · CASP13](#compare-alphafold1-alphafold2), [AlphaFold 3
 
 ### RoseTTAFold
 
-2021 · [Accurate prediction of protein structures and interactions using a 3-track neural network](https://doi.org/10.1126/science.abj8754) · [中文](../zh/fields/bio.md#study-rosettafold)
+2021 · [Accurate prediction of protein structures and interactions using a three-track neural network](https://doi.org/10.1126/science.abj8754) · [中文](../zh/fields/bio.md#study-rosettafold)
 
 Exchanges information among sequence, pairwise-distance and coordinate tracks, supporting protein and complex prediction as well as experimental structure interpretation.
 
@@ -313,7 +313,7 @@ Related fields · [Scientific agents](agents.md)
 
 2026 · [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](https://arxiv.org/abs/2609.17523v1) · [中文](../zh/fields/bio.md#study-sciencebuddy)
 
-Adapts instructions and skill text while holding the task model and reflector fixed; validation accuracy rises from 31.1% to 51.1%.
+On scientific question-answering and interaction tasks, updating instructions and skills raised validation accuracy from 31.1% to 51.1% with the task model and reflector fixed.
 
 - **What carries forward.** Adapted instruction, skill and harness text.
 - **Evidence boundary.** The gain concerns scientific question-answering and interaction tasks, not biological discovery rates; individual edit contributions are not fully isolated.

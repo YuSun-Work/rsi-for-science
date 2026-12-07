@@ -27,6 +27,10 @@
           "question": {
             "en": "Which structural claims can be checked independently?",
             "zh": "哪些结构预测可以独立验证？"
+          },
+          "label": {
+            "en": "Protein structure and molecular interactions",
+            "zh": "蛋白质结构与分子相互作用"
           }
         },
         {
@@ -34,6 +38,10 @@
           "question": {
             "en": "What was tested after a design was proposed?",
             "zh": "提出设计之后，哪些结果经过了实验检验？"
+          },
+          "label": {
+            "en": "Protein and genome design",
+            "zh": "蛋白质与基因组设计"
           }
         },
         {
@@ -41,6 +49,10 @@
           "question": {
             "en": "Which results transfer across cellular contexts?",
             "zh": "哪些结果可以迁移到新的细胞环境？"
+          },
+          "label": {
+            "en": "Genomics, cell states and perturbations",
+            "zh": "基因组、细胞状态与扰动"
           }
         },
         {
@@ -48,6 +60,10 @@
           "question": {
             "en": "What feedback changes a biomedical research workflow?",
             "zh": "哪些反馈改变了生物医学研究流程？"
+          },
+          "label": {
+            "en": "Biomedical research agents",
+            "zh": "生物医学研究智能体"
           }
         }
       ]
@@ -78,6 +94,10 @@
           "question": {
             "en": "What does a molecular predictor learn?",
             "zh": "分子预测模型学到了什么？"
+          },
+          "label": {
+            "en": "Molecular representations and reaction prediction",
+            "zh": "分子表征与反应预测"
           }
         },
         {
@@ -85,6 +105,10 @@
           "question": {
             "en": "How are proposed molecules and routes evaluated?",
             "zh": "怎样检验候选分子和合成路线？"
+          },
+          "label": {
+            "en": "Molecular design and retrosynthesis",
+            "zh": "分子设计与逆合成"
           }
         },
         {
@@ -92,6 +116,10 @@
           "question": {
             "en": "Which observations change the next experiment?",
             "zh": "哪些观测改变了下一次实验？"
+          },
+          "label": {
+            "en": "Closed-loop chemical experiments",
+            "zh": "闭环化学实验"
           }
         },
         {
@@ -99,6 +127,10 @@
           "question": {
             "en": "Which parts of a chemical workflow can be reused?",
             "zh": "化学研究流程中的哪些部分可以复用？"
+          },
+          "label": {
+            "en": "Chemical tools and reusable workflows",
+            "zh": "化学工具与可复用工作流"
           }
         }
       ]
@@ -129,6 +161,10 @@
           "question": {
             "en": "Where do learned representations and potentials transfer?",
             "zh": "学到的表征和势函数在哪些条件下可以迁移？"
+          },
+          "label": {
+            "en": "Property prediction and interatomic potentials",
+            "zh": "性质预测与原子间势"
           }
         },
         {
@@ -136,6 +172,10 @@
           "question": {
             "en": "What supports a candidate crystal structure?",
             "zh": "哪些证据支持候选晶体结构？"
+          },
+          "label": {
+            "en": "Crystal generation and structure determination",
+            "zh": "晶体生成与结构测定"
           }
         },
         {
@@ -143,6 +183,10 @@
           "question": {
             "en": "How do measurements change a materials campaign?",
             "zh": "测量如何改变一轮材料实验的走向？"
+          },
+          "label": {
+            "en": "Measurement and experimental selection",
+            "zh": "材料表征与实验选择"
           }
         }
       ]
@@ -173,6 +217,10 @@
           "question": {
             "en": "When are lifetime measurements available to the search?",
             "zh": "搜索过程中何时能知道电池寿命？"
+          },
+          "label": {
+            "en": "Battery lifetimes and charging protocols",
+            "zh": "电池寿命与充电策略"
           }
         },
         {
@@ -180,6 +228,10 @@
           "question": {
             "en": "Which material or device property is tested?",
             "zh": "研究检验了哪一种材料或器件性质？"
+          },
+          "label": {
+            "en": "Energy materials and device optimization",
+            "zh": "能源材料与器件优化"
           }
         },
         {
@@ -187,6 +239,10 @@
           "question": {
             "en": "What distinguishes a forecast from a control decision?",
             "zh": "预测与反馈控制分别检验什么？"
+          },
+          "label": {
+            "en": "Forecasting and physical control",
+            "zh": "预测与物理控制"
           }
         }
       ]
@@ -217,6 +273,10 @@
           "question": {
             "en": "What is the target of a forecast?",
             "zh": "预报所针对的目标是什么？"
+          },
+          "label": {
+            "en": "Weather forecasting",
+            "zh": "天气预报"
           }
         },
         {
@@ -224,6 +284,10 @@
           "question": {
             "en": "How do models represent uncertainty or physical dynamics?",
             "zh": "模型如何处理不确定性或物理过程？"
+          },
+          "label": {
+            "en": "Uncertainty and Earth-system dynamics",
+            "zh": "不确定性与地球系统动力学"
           }
         },
         {
@@ -231,6 +295,10 @@
           "question": {
             "en": "Which observations can the system choose to collect?",
             "zh": "系统能够主动选择采集哪些观测？"
+          },
+          "label": {
+            "en": "Adaptive ocean sampling",
+            "zh": "海洋自适应采样"
           }
         }
       ]
@@ -261,6 +329,10 @@
           "question": {
             "en": "What guides a prover toward a checked derivation?",
             "zh": "哪些信息引导证明器找出可验证的推导？"
+          },
+          "label": {
+            "en": "Automated theorem proving",
+            "zh": "自动定理证明"
           }
         },
         {
@@ -268,6 +340,10 @@
           "question": {
             "en": "How are candidate algorithms selected and verified?",
             "zh": "怎样选择并验证候选算法？"
+          },
+          "label": {
+            "en": "Algorithm discovery and program search",
+            "zh": "算法发现与程序搜索"
           }
         },
         {
@@ -275,6 +351,10 @@
           "question": {
             "en": "Who judges whether a conjecture is worth pursuing?",
             "zh": "如何判断一个猜想是否值得继续研究？"
+          },
+          "label": {
+            "en": "Conjecture generation and selection",
+            "zh": "猜想生成与筛选"
           }
         }
       ]
@@ -305,6 +385,10 @@
           "question": {
             "en": "Which data distinguish competing equations?",
             "zh": "什么数据能够区分相互竞争的方程？"
+          },
+          "label": {
+            "en": "Equation and law discovery",
+            "zh": "方程与物理规律发现"
           }
         },
         {
@@ -312,6 +396,10 @@
           "question": {
             "en": "What transfers from one physical instance to another?",
             "zh": "从一个物理问题中学到的什么能用于下一个问题？"
+          },
+          "label": {
+            "en": "Neural operators and physical simulators",
+            "zh": "神经算子与物理模拟"
           }
         },
         {
@@ -319,6 +407,10 @@
           "question": {
             "en": "What establishes the value of a proposed experiment?",
             "zh": "如何检验一个实验设计的价值？"
+          },
+          "label": {
+            "en": "Quantum experiment design",
+            "zh": "量子实验设计"
           }
         }
       ]
@@ -349,6 +441,10 @@
           "question": {
             "en": "Which scientific decision changed after execution?",
             "zh": "实际执行后，哪项科学决策发生了变化？"
+          },
+          "label": {
+            "en": "Automated laboratories and scientific decisions",
+            "zh": "自动化实验室与科学决策"
           }
         },
         {
@@ -356,6 +452,10 @@
           "question": {
             "en": "What experience transfers to a new robot task?",
             "zh": "哪些经验能够迁移到新的机器人任务？"
+          },
+          "label": {
+            "en": "Robot policies and cross-task transfer",
+            "zh": "机器人策略与跨任务迁移"
           }
         },
         {
@@ -363,6 +463,10 @@
           "question": {
             "en": "What changes the procedure used to develop a policy?",
             "zh": "训练策略的开发流程在哪一步发生了变化？"
+          },
+          "label": {
+            "en": "Policy development and skill acquisition",
+            "zh": "策略开发与技能习得"
           }
         }
       ]
@@ -393,6 +497,10 @@
           "question": {
             "en": "What supports a proposed hypothesis or literature claim?",
             "zh": "哪些证据支持提出的假设或文献结论？"
+          },
+          "label": {
+            "en": "Literature reasoning and hypothesis generation",
+            "zh": "文献推理与假设生成"
           }
         },
         {
@@ -400,6 +508,10 @@
           "question": {
             "en": "How is a computational research result confirmed?",
             "zh": "如何独立检验计算研究的结果？"
+          },
+          "label": {
+            "en": "Computational research and confirmation",
+            "zh": "计算研究与结果验证"
           }
         },
         {
@@ -407,6 +519,10 @@
           "question": {
             "en": "What is reused after an agent finishes a task?",
             "zh": "智能体在完成一次任务后保留了什么？"
+          },
+          "label": {
+            "en": "Experience, memory and reusable skills",
+            "zh": "经验、记忆与可复用技能"
           }
         },
         {
@@ -414,6 +530,10 @@
           "question": {
             "en": "What changed the rule for generating future changes?",
             "zh": "产生后续修改的规则是怎样改变的？"
+          },
+          "label": {
+            "en": "Self-modification and improver evaluation",
+            "zh": "自我修改与改进程序评估"
           }
         }
       ]
@@ -608,8 +728,8 @@
       "url": "https://arxiv.org/abs/2609.17523v1",
       "collection": "original",
       "contribution": {
-        "en": "Adapts instructions and skill text while holding the task model and reflector fixed; validation accuracy rises from 31.1% to 51.1%.",
-        "zh": "固定任务模型与反思器，适应指令和技能文本；独立验证集准确率由 31.1% 升至 51.1%。"
+        "en": "On scientific question-answering and interaction tasks, updating instructions and skills raised validation accuracy from 31.1% to 51.1% with the task model and reflector fixed.",
+        "zh": "在科学问答与交互任务上，固定任务模型与反思模块、只更新指令和技能后，验证准确率从 31.1% 升至 51.1%。"
       },
       "retained": {
         "en": "Adapted instruction, skill and harness text.",
@@ -883,8 +1003,8 @@
     },
     {
       "id": "molrsi",
-      "name": "MolRSI",
-      "title": "Molrsi: A recursive self-improving ai agent for molecular discovery",
+      "name": "MoLRSI",
+      "title": "MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery",
       "authors": "Yikun Zhang, Xiwei Cheng, Mingze Yuan, et al.",
       "year": 2026,
       "field": "chemistry",
@@ -1461,7 +1581,7 @@
     {
       "id": "robot-scientist",
       "name": "Robot Scientist · Adam",
-      "title": "The automation of science",
+      "title": "The Automation of Science",
       "authors": "Ross D. King et al.",
       "year": 2009,
       "field": "robotics",
@@ -1487,7 +1607,7 @@
     {
       "id": "robocat",
       "name": "RoboCat",
-      "title": "RoboCat: A self-improving generalist agent for robotic manipulation",
+      "title": "RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation",
       "authors": "Konstantinos Bousmalis, Giulia Vezzani, Dushyant Rao, Coline Devin, Alex X. Lee et al.",
       "year": 2023,
       "field": "robotics",
@@ -1511,7 +1631,7 @@
     {
       "id": "eureka",
       "name": "Eureka",
-      "title": "Eureka: Human-level reward design via coding large language models",
+      "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
       "authors": "Yecheng Jason Ma, William Liang, Guanzhi Wang, De-An Huang, Osbert Bastani, Dinesh Jayaraman, Yuke Zhu, Linxi Fan, Anima Anandkumar",
       "year": 2024,
       "field": "robotics",
@@ -1537,7 +1657,7 @@
     {
       "id": "dreureka",
       "name": "DrEureka",
-      "title": "DrEureka: Language model guided sim-to-real transfer",
+      "title": "DrEureka: Language Model Guided Sim-To-Real Transfer",
       "authors": "Yecheng Jason Ma, William Liang, Hung-Ju Wang, Sam Wang, Yuke Zhu, Linxi Fan, Osbert Bastani, Dinesh Jayaraman",
       "year": 2024,
       "field": "robotics",
@@ -1563,7 +1683,7 @@
     {
       "id": "enpire",
       "name": "ENPIRE",
-      "title": "ENPIRE: Agentic robot policy self-improvement in the real world",
+      "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
       "authors": "Wenli Xiao, Jia Xie, Tonghe Zhang, Haotian Lin, Letian Fu, Haoru Xue, Jalen Lu, Yi Yang et al.",
       "year": 2026,
       "field": "robotics",
@@ -1787,7 +1907,7 @@
     {
       "id": "rosettafold",
       "name": "RoseTTAFold",
-      "title": "Accurate prediction of protein structures and interactions using a 3-track neural network",
+      "title": "Accurate prediction of protein structures and interactions using a three-track neural network",
       "authors": "Minkyung Baek et al.",
       "year": 2021,
       "field": "bio",

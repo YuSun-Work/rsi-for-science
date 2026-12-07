@@ -37,7 +37,7 @@ Related fields · [Life sciences](bio.md), [Chemistry](chemistry.md)
 
 ### Robot Scientist · Adam
 
-2009 · [The automation of science](https://doi.org/10.1126/science.1165620) · [中文](../zh/fields/robotics.md#study-robot-scientist)
+2009 · [The Automation of Science](https://doi.org/10.1126/science.1165620) · [中文](../zh/fields/robotics.md#study-robot-scientist)
 
 Connects hypothesis generation, experiment selection, physical execution, and hypothesis elimination in yeast functional genomics.
 
@@ -126,7 +126,7 @@ Compare with [Octo](#compare-open-x-embodiment-octo)
 
 ### RoboCat
 
-2023 · [RoboCat: A self-improving generalist agent for robotic manipulation](https://arxiv.org/abs/2306.11706v2) · [中文](../zh/fields/robotics.md#study-robocat)
+2023 · [RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation](https://arxiv.org/abs/2306.11706v2) · [中文](../zh/fields/robotics.md#study-robocat)
 
 Retrains on demonstrations and self-collected episodes, feeding generated experience back into a generalist manipulation policy.
 
@@ -182,7 +182,7 @@ Compare with [RoboCat](#compare-robocat-aspire) · [Survey, p. 61](../../paper/s
 
 ### ENPIRE
 
-2026 · [ENPIRE: Agentic robot policy self-improvement in the real world](https://arxiv.org/abs/2606.19980v2) · [中文](../zh/fields/robotics.md#study-enpire)
+2026 · [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980v2) · [中文](../zh/fields/robotics.md#study-enpire)
 
 First constructs safety, reset, and verification procedures with human feedback; then freezes the interface while agents edit policy-development code and hyperparameters.
 
@@ -195,7 +195,7 @@ Compare with [Robot Scientist · Adam](#compare-robot-scientist-enpire), [RoboCa
 
 ### DrEureka
 
-2024 · [DrEureka: Language model guided sim-to-real transfer](https://arxiv.org/abs/2406.01967v1) · [中文](../zh/fields/robotics.md#study-dreureka)
+2024 · [DrEureka: Language Model Guided Sim-To-Real Transfer](https://arxiv.org/abs/2406.01967v1) · [中文](../zh/fields/robotics.md#study-dreureka)
 
 Searches reward and domain-randomization configurations for language-model-guided sim-to-real transfer.
 
@@ -208,7 +208,7 @@ Compare with [Eureka](#compare-eureka-dreureka) · Related fields · [Scientific
 
 ### Eureka
 
-2024 · [Eureka: Human-level reward design via coding large language models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) · [中文](../zh/fields/robotics.md#study-eureka)
+2024 · [Eureka: Human-Level Reward Design via Coding Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) · [中文](../zh/fields/robotics.md#study-eureka)
 
 Revises reward code using task fitness and reward-component feedback; policy training then consumes the generated rewards.
 

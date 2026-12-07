@@ -37,7 +37,7 @@
 
 ### Robot Scientist · Adam
 
-2009 · [The automation of science](https://doi.org/10.1126/science.1165620) · [English](../../fields/robotics.md#study-robot-scientist)
+2009 · [The Automation of Science](https://doi.org/10.1126/science.1165620) · [English](../../fields/robotics.md#study-robot-scientist)
 
 将假设生成、实验选择、物理执行和假设排除连接起来，研究酵母功能基因组学。
 
@@ -126,7 +126,7 @@
 
 ### RoboCat
 
-2023 · [RoboCat: A self-improving generalist agent for robotic manipulation](https://arxiv.org/abs/2306.11706v2) · [English](../../fields/robotics.md#study-robocat)
+2023 · [RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation](https://arxiv.org/abs/2306.11706v2) · [English](../../fields/robotics.md#study-robocat)
 
 使用示范与自主采集片段进行再训练，将自生成经验反馈到通用操作策略。
 
@@ -182,7 +182,7 @@
 
 ### ENPIRE
 
-2026 · [ENPIRE: Agentic robot policy self-improvement in the real world](https://arxiv.org/abs/2606.19980v2) · [English](../../fields/robotics.md#study-enpire)
+2026 · [ENPIRE: Agentic Robot Policy Self-Improvement in the Real World](https://arxiv.org/abs/2606.19980v2) · [English](../../fields/robotics.md#study-enpire)
 
 先以人类反馈构建安全、复位和验证接口，再冻结接口，让智能体编辑策略开发代码与超参数。
 
@@ -195,7 +195,7 @@
 
 ### DrEureka
 
-2024 · [DrEureka: Language model guided sim-to-real transfer](https://arxiv.org/abs/2406.01967v1) · [English](../../fields/robotics.md#study-dreureka)
+2024 · [DrEureka: Language Model Guided Sim-To-Real Transfer](https://arxiv.org/abs/2406.01967v1) · [English](../../fields/robotics.md#study-dreureka)
 
 联合搜索奖励与域随机化配置，把语言模型辅助的训练配置用于仿真到现实迁移。
 
@@ -208,7 +208,7 @@
 
 ### Eureka
 
-2024 · [Eureka: Human-level reward design via coding large language models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) · [English](../../fields/robotics.md#study-eureka)
+2024 · [Eureka: Human-Level Reward Design via Coding Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) · [English](../../fields/robotics.md#study-eureka)
 
 利用任务适应度和奖励分量反馈修订奖励代码，再由策略训练消费这些代码。
 

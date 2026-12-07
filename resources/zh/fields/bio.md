@@ -88,7 +88,7 @@
 
 ### RoseTTAFold
 
-2021 · [Accurate prediction of protein structures and interactions using a 3-track neural network](https://doi.org/10.1126/science.abj8754) · [English](../../fields/bio.md#study-rosettafold)
+2021 · [Accurate prediction of protein structures and interactions using a three-track neural network](https://doi.org/10.1126/science.abj8754) · [English](../../fields/bio.md#study-rosettafold)
 
 通过序列、残基距离和三维坐标三条信息轨道联合推理，支持单体、复合物预测及实验结构解释。
 
@@ -313,7 +313,7 @@
 
 2026 · [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](https://arxiv.org/abs/2609.17523v1) · [English](../../fields/bio.md#study-sciencebuddy)
 
-固定任务模型与反思器，适应指令和技能文本；独立验证集准确率由 31.1% 升至 51.1%。
+在科学问答与交互任务上，固定任务模型与反思模块、只更新指令和技能后，验证准确率从 31.1% 升至 51.1%。
 
 - **可继承的成果。** 适应后的指令、技能与 harness 程序文本。
 - **证据边界。** 收益针对科学问答和交互任务，不是生物发现率提高；各项编辑的独立贡献未完全分离。

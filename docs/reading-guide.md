@@ -4,6 +4,8 @@ A laboratory can test a promising charging protocol on fifty fresh cells and sti
 
 The [evidence map](evidence-map.md) opens each comparison in Figure 13, and the [evaluation guide](evaluating-rsi.md) works through common starting states, independent confirmation and replication.
 
+![Original survey Figure 1. Scientific knowledge, research capability and the update procedure are traced across three investigations.](../assets/what-changes.png)
+
 ## Choose a route
 
 | If you want to… | Read in this order | Question to take with you |

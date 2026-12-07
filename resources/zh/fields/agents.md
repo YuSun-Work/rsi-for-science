@@ -15,7 +15,7 @@
 
 [查看 10 组研究对照](#paired-readings)
 
-![早期和后期改进程序分别修订同一起始研究系统的副本。另一项比较则改变产生这些程序的学习历史。](../../../assets/common-start.png)
+![早期和后期改进程序分别修订同一起始研究系统的副本。另一项比较则改变产生这些程序的学习历史。](../../../assets/common-start.zh-CN.png)
 
 <a name="topic-literature-hypotheses"></a>
 

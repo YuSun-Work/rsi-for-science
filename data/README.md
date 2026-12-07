@@ -2,7 +2,7 @@
 
 [Download the catalog](catalog.json) · [Browse in English](../resources/atlas-index.md) · [中文目录](../resources/zh/atlas-index.md) · [Companion overview](../README.md)
 
-The JSON file supplies the GitHub field guides. It describes the 7 December 2026 ARBOR collection, including research beyond the manuscript’s references. Stable study IDs let readers join the bilingual annotations, primary links and editorial comparisons. The printed article has its own [BibTeX reference library](../paper/references.bib).
+The JSON file supplies the field and subfield tables in the [English](../README.md#study-directory) and [Chinese](../README.zh-CN.md#study-directory) READMEs as well as the detailed field guides. It describes the 7 December 2026 ARBOR collection, including research beyond the manuscript’s references. Stable study IDs let readers join the bilingual annotations, primary links and editorial comparisons. The printed article has its own [BibTeX reference library](../paper/references.bib).
 
 | Collection | What a record represents | Fields useful for analysis |
 | --- | --- | --- |
