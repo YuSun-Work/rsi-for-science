@@ -1,0 +1,229 @@
+{
+  "schema": "chapter5_configuration_matrix_v1",
+  "literature_cutoff": "2026-11-02",
+  "verified_on": "2026-11-10",
+  "selection": "Purposive configurations selected to contrast evidence types, not an exhaustive biological census or method ranking.",
+  "feedback_code": "F_V",
+  "claim_definitions": {
+    "scientific_output": "Bounded source-reported research result under the validation stated for this configuration; subtype distinguishes predictive/methodological evidence from measured biological outcome. For agent-control rows, benchmark contrasts are extracted under feedback or retained-capability benefit; scientific output is left unassessed unless a separate output is evaluated. This convention does not deny those experiments methodological value.",
+    "feedback_use": "Here the matrix assesses the outcome benefit of feedback content under an identifying contrast. Implemented routing or decision responsiveness is recorded separately; this narrower test does not redefine the general framework.",
+    "retained_capability": "Benefit of an inherited system-involved change on later research or fresh instances under the specified scope.",
+    "improver_gain": "Later improver produces better capability updates from compatible starts.",
+    "recursive_origin": "Causal contribution of the recursive return path to a gain, under a path intervention."
+  },
+  "status_legend": {
+    "S": "supported",
+    "I": "tested_inconclusive",
+    "A": "not_assessed",
+    "NR": "not_reported_in_inspected_scope"
+  },
+  "status_interpretation": {
+    "supported": "Supported only for the bounded endpoint and inspected configuration, not independent replication.",
+    "tested_inconclusive": "A relevant contrast was tested but the extracted evidence does not resolve a useful benefit or equivalence.",
+    "not_assessed": "This question is outside the extracted comparison; neither positive nor negative evidence.",
+    "not_reported_in_inspected_scope": "No identifying comparison found in the stated inspected configuration/materials, not an assertion about the entire paper or field."
+  },
+  "source_details": "See existing evidence/life_sciences_claims.json, evidence/biology_expansion.json and revision_chapter5/*_source_audit.json. Access limits apply to all nonfinding statements.",
+  "records": [
+    {
+      "id": "BIO5-GEARS",
+      "configuration": "GEARS: held-out perturbation prediction",
+      "source_keys": [
+        "bioexp_gears2024"
+      ],
+      "scope_and_retained_object": "Gene-relationship priors support predictions of held-out perturbations. The reusable object is a response predictor; the tested split determines the extrapolation claim.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "predictive_or_methodological",
+      "implemented_return_path": "Training data produce a predictor; no iterative acquisition loop is assessed here.",
+      "evidence_records": [
+        "BIOEXP_PERTURBATION"
+      ],
+      "limitation": "Prediction of measured responses is not a newly confirmed causal mechanism; grouped legacy profile is a navigation source, not a pooled experiment.",
+      "table_summary": "Gene-relationship priors inform a response predictor evaluated on held-out perturbations. The split specifies which perturbations are new."
+    },
+    {
+      "id": "BIO5-SCARCHES",
+      "configuration": "scArches: reference mapping",
+      "source_keys": [
+        "bioexp_scarches2022"
+      ],
+      "scope_and_retained_object": "Reference parameters and a query-adaptation interface support mapping new datasets. Preserving a reference and improving how references are constructed are different targets.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "predictive_or_methodological",
+      "implemented_return_path": "Query adaptation reuses the reference; no experience-derived reference-construction procedure is compared.",
+      "evidence_records": [
+        "BIOEXP_REFERENCE"
+      ],
+      "limitation": "The mapping result is a computational contribution. This extraction does not isolate a benefit of within-system procedural inheritance.",
+      "table_summary": "New datasets are mapped to a preserved reference by fitting a restricted set of weights."
+    },
+    {
+      "id": "BIO5-SAMPLE",
+      "configuration": "SAMPLE: prospective GH1 campaigns",
+      "source_keys": [
+        "bioexp_sample2024"
+      ],
+      "scope_and_retained_object": "Four autonomous trajectories improve protein thermostability. Valid measurements update a predictor consumed by fixed acquisition; quality gates filter unusable outcomes.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_biological",
+      "implemented_return_path": "Implemented: assay validity gating, GP update and later acquisition.",
+      "evidence_records": [
+        "BIOEXP_SAMPLE"
+      ],
+      "limitation": "Physical trajectories and retrospective acquisition comparisons answer different questions. No isolated feedback-content effect is assigned here.",
+      "table_summary": "Four robotic campaigns report gains in protein thermostability. Assays passing quality checks update the predictor used by a fixed selection rule."
+    },
+    {
+      "id": "BIO5-BIOAUTOMATA",
+      "configuration": "BioAutomata: lycopene optimization",
+      "source_keys": [
+        "bioexp_bioautomata2019"
+      ],
+      "scope_and_retained_object": "Production measurements guide fixed Bayesian optimization, with a random-library comparator. The comparison supports the search package in its design space.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_biological",
+      "implemented_return_path": "Implemented: production measurements update the GP for later batch selection.",
+      "evidence_records": [
+        "BIOEXP_BIOAUTOMATA"
+      ],
+      "limitation": "Random search is not the same control as permuting feedback inside an otherwise matched adaptive system; biological replicates are not independent full search runs.",
+      "table_summary": "Production measurements guide fixed Bayesian optimization, with a random-library comparator. The endpoint is measured production within the tested design space."
+    },
+    {
+      "id": "BIO5-GUPTA",
+      "configuration": "BioDiscoveryAgent: Claude 3.5 / IL2 replay",
+      "source_keys": [
+        "gupta2025"
+      ],
+      "scope_and_retained_object": "Real versus permuted feedback: 59.4 versus 57.6 mean hits. Similar means leave the feedback-benefit contrast unresolved; no equivalence margin is tested.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "tested_inconclusive",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "implemented_return_path": "Implemented within replay; content effect tested, with inconclusive benefit in this extracted contrast.",
+      "evidence_records": [
+        "LIFE-FB-01"
+      ],
+      "limitation": "One no-tool configuration, five complete runs per condition. Predictive replay hits are not prospective biological confirmations.",
+      "table_summary": "Genuine and permuted labels gave 59.4 and 57.6 mean hits. Practical equivalence remains unresolved."
+    },
+    {
+      "id": "BIO5-WAINRIB",
+      "configuration": "Cell Painting: Sonnet 4.6 ICL-EF replay",
+      "source_keys": [
+        "wainrib2026"
+      ],
+      "scope_and_retained_object": "Real versus reported permuted-label feedback: 29.3 versus 18.4 mean hits. Benefit is supported for the specified prompt and ten-feature comparison.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "supported",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "implemented_return_path": "Implemented and controlled within-session replay; fixed outcome summaries and gene-prefix prompts are part of the configuration.",
+      "evidence_records": [
+        "LIFE-FB-02"
+      ],
+      "limitation": "Source-defined hits are not independent biological discoveries. Permutation handling of all derived fields was not code-audited; inferential units are ten feature means.",
+      "table_summary": "The specified prompt gave 29.3 mean hits with genuine labels and 18.4 under the reported permutation, averaged over ten features."
+    },
+    {
+      "id": "BIO5-ROBIN",
+      "configuration": "Robin: human-executed in vitro investigation",
+      "source_keys": [
+        "robin2026"
+      ],
+      "scope_and_retained_object": "Agent proposals and human-run experiments support a preclinical phenotype investigation. Experimental results return to the ongoing research workflow.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_biological",
+      "implemented_return_path": "Implemented prospective proposal/experiment/analysis return path with human inputs.",
+      "evidence_records": [
+        "feedback_source_audit.json:robin2026"
+      ],
+      "limitation": "Human guidance and execution are part of the system; in vitro evidence is not clinical benefit, and architecture ablations do not isolate retained procedural transfer."
+    },
+    {
+      "id": "BIO5-STELLA",
+      "configuration": "STELLA arXiv v1: trial scaling",
+      "source_keys": [
+        "stella2025"
+      ],
+      "scope_and_retained_object": "Templates and tools persist, but the displayed gains accompany a one- to nine-fold trial-budget increase. A matched retention-benefit contrast is not established.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "implemented_return_path": "Source-described template/tool inheritance and later use; implementation not independently code-audited.",
+      "evidence_records": [
+        "feedback_source_audit.json:stella2025"
+      ],
+      "limitation": "Not assessed is not tested and disproved. Interpretation is restricted to arXiv v1 and is not extended to the unmatched expanded manuscript.",
+      "table_summary": "Templates and tools persist across tasks. Accuracy rises as the trial budget increases from one to nine times baseline."
+    },
+    {
+      "id": "BIO5-SCIENCEBUDDY",
+      "configuration": "ScienceBuddy: fixed-model harness",
+      "source_keys": [
+        "sciencebuddy"
+      ],
+      "scope_and_retained_object": "Adapted instruction/skill text improves separate validation accuracy from 31.1% to 51.1%. Fixed simulation and editing models contribute to adaptation.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "not_assessed",
+        "retained_capability": "supported",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "implemented_return_path": "Accepted procedural text is loaded for later validation tasks.",
+      "evidence_records": [
+        "LIFE-CAP-03"
+      ],
+      "limitation": "Computational task capability, not a measured biological discovery. The standalone contrast does not isolate individual edits or evaluate the separate coupled model/harness updater."
+    }
+  ],
+  "bibliography_aliases": {
+    "gupta2025bo": "gupta2025",
+    "feedbackperturbation2026": "wainrib2026"
+  }
+}

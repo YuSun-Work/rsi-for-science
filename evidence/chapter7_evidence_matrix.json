@@ -1,0 +1,190 @@
+{
+  "title": "Materials configuration-level evidence profiles",
+  "literature_cutoff": "2026-11-02",
+  "verification_date": "2026-11-11",
+  "status_legend": {
+    "S": "supported within stated scope",
+    "A": "not assessed by this configuration",
+    "NE": "not established by available comparison",
+    "NR": "identifying comparison not reported in inspected scope",
+    "I": "inconclusive identifying comparison"
+  },
+  "feedback_code": "F_D",
+  "claim_definitions": {
+    "O": "scientific output including computational and methodological results, typed by evidence regime",
+    "F": "controlled evidence that feedback content changes subsequent decisions; benefit at the scientific endpoint is a separate claim",
+    "C": "benefit of retained research capability on stated later use",
+    "G": "earlier–later improver comparison from compatible starting learners",
+    "R": "causal contribution of recursive return path"
+  },
+  "records": [
+    {
+      "id": "MAT-P01",
+      "configuration": "GNoME; computational learning",
+      "source_keys": [
+        "gnome2023"
+      ],
+      "scope_and_retained_object": "DFT labels expand training; predictors and stable structures guide later screening. Common AIRSS-distribution tests support predictive benefit. The 21-to-11 meV trajectory is not a fixed-panel causal estimate.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "identifying comparison not reported in inspected scope",
+        "retained_capability": "supported within stated scope",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "c",
+        "retained_capability": "c"
+      },
+      "executed_route": "DFT calculations → retained labels and predictor parameters → subsequent exploration",
+      "source_scope_and_inference_limit": "Fig. 1a,e; Methods; SI §3.2/Fig. 8. Computational retained predictive benefit, not independently repeated physical discovery.",
+      "table_summary": "DFT labels expand training; predictors and stable structures guide later screening. Common AIRSS-distribution tests support predictive benefit. The change from 21 to 11 meV/atom spans successive screening rounds."
+    },
+    {
+      "id": "MAT-P02",
+      "configuration": "DP-GEN; trajectory acquisition",
+      "source_keys": [
+        "zhang2019dpgen"
+      ],
+      "scope_and_retained_object": "MD proposes configurations; force disagreement selects DFT labels; refitting supports later exploration. The retained potential outperforms the compared empirical potential on stated off-training computational tests.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "identifying comparison not reported in inspected scope",
+        "retained_capability": "not established by available comparison",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "c"
+      },
+      "executed_route": "MD configurations → force disagreement → DFT → expanded training set → retrained potential",
+      "source_scope_and_inference_limit": "2019 article/arXiv v2 methods/results, especially Fig. 6 off-training Mg–Al structures. Comparison of the final DP potential with MEAM establishes predictive artifact performance, not the effect of retaining an update relative to an earlier or reset DP state. Active acquisition, per-round gain, and earlier–later updater effectiveness are not isolated."
+    },
+    {
+      "id": "MAT-P03",
+      "configuration": "MatterGen; selected physical validation",
+      "source_keys": [
+        "mattergen2025"
+      ],
+      "scope_and_retained_object": "A fixed generator supplies filtered candidates for expert selection and synthesis. The characterized disordered sample and inferred modulus support a bounded physical result; no experimental return to retraining is reported.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "not assessed by this configuration",
+        "retained_capability": "identifying comparison not reported in inspected scope",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "p"
+      },
+      "executed_route": "Generator → computational filtering → expert choice → synthesis and characterization; no experimentally updated generator in this validation",
+      "source_scope_and_inference_limit": "Main synthesis section and SI D.10.1–D.10.8. One of four candidate compositions, not four total synthesis operations; four indentation locations on one pellet.",
+      "table_summary": "A fixed generator supplies filtered candidates for expert selection and synthesis. The disordered specimen and its inferred modulus are the experimental endpoints."
+    },
+    {
+      "id": "MAT-P04",
+      "configuration": "A-Lab; synthesis and revision",
+      "source_keys": [
+        "alab2023",
+        "alabcorrection",
+        "leeman2024",
+        "szymanski2023arrows"
+      ],
+      "scope_and_retained_object": "Synthesis/XRD updates pairwise reaction records and subsequent route choices. Corrected phase assignments are post hoc author reanalysis. Local state reuse is traceable; its isolated benefit and automated correction propagation are unestablished.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "identifying comparison not reported in inspected scope",
+        "retained_capability": "not established by available comparison",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "p"
+      },
+      "executed_route": "Synthesis → automated XRD interpretation → reaction memory → subsequent recipe; manual revision occurs outside that original loop",
+      "source_scope_and_inference_limit": "Original autonomous trajectory, independent criticism and author correction have separate units and standards. Corrected 36/57 confirmed outcomes do not imply phase-pure or novel products throughout.",
+      "table_summary": "Synthesis/XRD updates pairwise reaction records and subsequent route choices. Corrected phase assignments are post hoc author reanalysis. The campaign traces intermediate phases to later precursor choices. Downstream use of the post hoc correction remains open."
+    },
+    {
+      "id": "MAT-P05",
+      "configuration": "ARROWS3; recorded-library comparison",
+      "source_keys": [
+        "szymanski2023arrows"
+      ],
+      "scope_and_retained_object": "Reaction-informed route selection identifies all ten high-purity YBCO routes in fewer recorded-library queries than the reported optimizers. Baselines differ in representation and temperature sampling; this is method-comparison evidence, not an isolated memory or updater effect.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "not established by available comparison",
+        "retained_capability": "not established by available comparison",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "r"
+      },
+      "executed_route": "Measured phase identities and fractions → pairwise pathway estimates → updated route ranking",
+      "source_scope_and_inference_limit": "Retrospective comparison on a 188-point experimentally collected synthesis library. Algorithm and information differences limit attribution. Endpoint is discovery of all ten high-purity routes, not first-hit speed; D-optimal design found three routes in its first twelve trials.",
+      "table_summary": "Reaction-informed route selection identifies all ten high-purity YBCO routes in fewer recorded-library queries than the reported optimizers. The compared methods differ in reaction memory, representation and temperature sampling."
+    },
+    {
+      "id": "MAT-P06",
+      "configuration": "CAMEO; measurement and replay",
+      "source_keys": [
+        "kusne2020"
+      ],
+      "scope_and_retained_object": "Adaptive XRD of a prepared library updates phase estimates and selects later measurements. Expert-fitted, pre-acquired optical spectra supply the property objective. Post hoc replay supports a phase-informed configuration comparison.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "not established by available comparison",
+        "retained_capability": "not established by available comparison",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "p,r"
+      },
+      "executed_route": "XRD → phase estimate → region-specific property models/acquisition → next XRD point; expert property fitting retained",
+      "source_scope_and_inference_limit": "177-point GST library; 19-iteration physical search and 100-run post-collection simulations are distinct units. No autonomous synthesis or isolated retained-state contrast."
+    },
+    {
+      "id": "MAT-P08",
+      "configuration": "SARA-H; processing and phase mapping",
+      "source_keys": [
+        "chang2026sarah"
+      ],
+      "scope_and_retained_object": "Laser annealing changes a prepared film; XRD phase estimates update the process surrogate and next anneal. Humans may revise phase targets. Strategy acceleration is tested in synthetic benchmarks fitted to measured data.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "not established by available comparison",
+        "retained_capability": "not established by available comparison",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "p,r"
+      },
+      "executed_route": "Annealing → XRD/CrystalShift phase probabilities → GP update → subsequent composition/temperature/dwell selection",
+      "source_scope_and_inference_limit": "Version-of-record full PDF, physical oxide-film studies, Methods and synthetic sampling benchmarks. Phase activation is a proxy, not a measured functional property. No earlier/later retained-updater test."
+    },
+    {
+      "id": "MAT-P07",
+      "configuration": "Adaptive search-space definition",
+      "source_keys": [
+        "iwasaki2026searchspace"
+      ],
+      "scope_and_retained_object": "Accumulated DFT observations condition an LLM that selects the next ternary space; a common GPR/UCB loop searches within it. Results concern dataset-based search; prior knowledge and observation use are not separated.",
+      "five_claim_status": {
+        "scientific_output": "supported within stated scope",
+        "feedback_use": "not established by available comparison",
+        "retained_capability": "identifying comparison not reported in inspected scope",
+        "improver_gain": "identifying comparison not reported in inspected scope",
+        "recursive_origin": "identifying comparison not reported in inspected scope"
+      },
+      "claim_subscripts": {
+        "scientific_output": "r"
+      },
+      "executed_route": "Observed DFT values → selected element triplet → inner Bayesian optimization → later space proposal",
+      "source_scope_and_inference_limit": "Numerical demonstration over B2 alloys, ten independent runs per strategy/property. No robotic source exchange or physical synthesis; no old–new outer-improver comparison."
+    }
+  ]
+}

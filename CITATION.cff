@@ -5,15 +5,19 @@ type: dataset
 authors:
   - name: RSI for Science contributors
 repository-code: "https://github.com/YuSun-Work/rsi-for-science"
+version: "survey-review-2026-12-10"
+date-released: 2026-12-10
 preferred-citation:
   type: unpublished
-  title: "Recursive Self-Improvement for Science: A Survey"
+  title: "Recursive Self-Improvement for Science: From Automated Discovery to Learning How to Discover"
   year: 2026
   authors:
     - family-names: Sun
       given-names: Yu
     - family-names: Xiao
       given-names: Chenghao
+    - family-names: Cen
+      given-names: Jiacheng
     - family-names: Yuan
       given-names: Chaohao
     - family-names: Du
@@ -22,10 +26,14 @@ preferred-citation:
       given-names: Wenlin
     - family-names: Lu
       given-names: Yan
-    - family-names: Cen
-      given-names: Jiacheng
     - family-names: Li
       given-names: Sai
+    - family-names: Yang
+      given-names: Xinmei
+    - family-names: Qu
+      given-names: Chengrui
+    - family-names: Lin
+      given-names: Ning
     - family-names: Chen
       given-names: Run
     - family-names: Han
@@ -38,8 +46,18 @@ preferred-citation:
       given-names: Wenzhuo
     - family-names: Luo
       given-names: Wei
+    - family-names: Liu
+      given-names: Matthew
+    - family-names: Guo
+      given-names: Jinyu
+    - family-names: Yu
+      given-names: Jialin
+    - family-names: Liu
+      given-names: Guiliang
     - family-names: Huang
       given-names: Wenbing
+    - family-names: Li
+      given-names: Jia
     - family-names: Bian
       given-names: Yatao
     - family-names: Xu
@@ -54,4 +72,4 @@ preferred-citation:
       given-names: Jin
     - family-names: Wang
       given-names: Yingqi
-  url: "https://github.com/YuSun-Work/rsi-for-science/blob/2026-12-07/paper/survey.pdf"
+  url: "https://github.com/YuSun-Work/rsi-for-science/blob/survey-review-2026-12-10/paper/survey-reviewed.pdf"

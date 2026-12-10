@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "status": "proposed reporting template, not evidence of implementation",
+  "literature_cutoff": "2026-11-02",
+  "object": {
+    "kind": null,
+    "id": null,
+    "version": null,
+    "candidate_to_specimen_mapping": null,
+    "batch_id": null
+  },
+  "reference_context": {
+    "calculation_settings": null,
+    "reference_structures_and_energy": null,
+    "temperature_pressure": null,
+    "preparation_history": null,
+    "defects_disorder_phase_mixture": null
+  },
+  "evidence": {
+    "raw_artifacts": [],
+    "instrument_calibration": null,
+    "analysis_version": null,
+    "interpretation": null,
+    "alternatives": [],
+    "uncertainty": null,
+    "claim_status": null
+  },
+  "retention_and_use": {
+    "consumer": null,
+    "executed_functional_roles": [],
+    "retained_artifact": null,
+    "later_use": null,
+    "comparison_supporting_benefit": null
+  },
+  "revision": {
+    "supersedes": null,
+    "reason": null,
+    "known_descendants": [],
+    "unknown_dependencies": [],
+    "independent_support": [],
+    "review_actions": [],
+    "review_status": null
+  },
+  "acceptance": {
+    "validity_conditions": [],
+    "escalation_trigger": null,
+    "revalidation_endpoint": null,
+    "withdrawal_condition": null
+  },
+  "resources": {
+    "compute": null,
+    "synthesis": null,
+    "characterization": null,
+    "expert_effort": null,
+    "confirmation": null
+  }
+}

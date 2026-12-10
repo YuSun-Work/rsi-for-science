@@ -1,0 +1,217 @@
+{
+  "schema": "chapter6_configuration_matrix_v1",
+  "literature_cutoff": "2026-11-02",
+  "verified_on": "2026-11-11",
+  "selection": "Purposive mechanism contrasts; not an exhaustive census or ranking. Paper-reported RSI-Anything comparisons and MolRSI pMHC validation remain in the prose rather than being pooled with release/antibacterial configurations.",
+  "feedback_code": "F_V",
+  "claim_definitions": {
+    "scientific_output": "Claim-appropriate chemical output in the extracted physical configuration. Computational control effects are recorded under C; leaving O unassessed does not deny methodological value.",
+    "feedback_use": "Controlled comparison of outcome benefit from feedback content in the stated evaluation. Implemented feedback routing is recorded independently.",
+    "retained_capability": "Bounded benefit of retained experience or an evaluated retained recipe in later use. Scope must distinguish source-history transfer from selected-recipe cost.",
+    "improver_gain": "A later improver produces better capability changes from compatible starts.",
+    "recursive_origin": "An intervention identifies the causal contribution of the recursive return path."
+  },
+  "status_legend": {
+    "S": "supported",
+    "I": "tested_inconclusive",
+    "A": "not_assessed",
+    "NR": "not_reported_in_inspected_scope"
+  },
+  "status_interpretation": {
+    "supported": "Only the stated endpoint/configuration; source-reported, not reproduced here.",
+    "tested_inconclusive": "A relevant test did not resolve the bounded benefit question.",
+    "not_assessed": "Not identified by the extracted comparison; not evidence of no effect.",
+    "not_reported_in_inspected_scope": "No identifying comparison in the documented inspected material; not a field-wide absence claim."
+  },
+  "source_details": "revision_chapter6/*source_audit.json and CHEM_LOOPS_SOURCE_AUDIT.json; historical readings and current access limitations are distinct.",
+  "records": [
+    {
+      "id": "CHEM6-BURGER",
+      "configuration": "Mobile chemist: physical campaign",
+      "source_keys": [
+        "burger2020"
+      ],
+      "scope_and_retained_object": "Activity measurements guide a fixed search. Batch controls and manual confirmation support the gain in photocatalyst activity.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_chemical",
+      "claim_subscripts": {},
+      "implemented_return_path": "Activity measurement -> retained search history -> next formulation.",
+      "limitation": "688 experiments are not 688 independent campaigns. Simulated searches are distinct from physical confirmation.",
+      "primary_locators": "Publisher abstract/captions; SI S21, S24–S27"
+    },
+    {
+      "id": "CHEM6-GRANDA",
+      "configuration": "Granda: reaction discovery",
+      "source_keys": [
+        "granda2018",
+        "granda2019correction"
+      ],
+      "scope_and_retained_object": "Accumulated spectral labels train a reactivity predictor. A retrospective test compares predictions with random guesses. Later characterization revised one product assignment.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_chemical",
+      "claim_subscripts": {},
+      "implemented_return_path": "NMR/IR -> SVM labels -> retained records/LDA -> candidate selection.",
+      "limitation": "Retrospective random-guess accuracy is not same-predictor random-sampling or frozen-model attribution; source labels require correction propagation.",
+      "primary_locators": "Corrected main text, Fig.3c, Methods; pinned Heterocycles.ipynb"
+    },
+    {
+      "id": "CHEM6-KOSCHER",
+      "configuration": "Koscher: physical discovery",
+      "source_keys": [
+        "koscher2023"
+      ],
+      "scope_and_retained_object": "Dye measurements retrain the predictors used for selection. Local cross-validation tests prediction error. A frozen-predictor campaign would test discovery efficiency.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_chemical",
+      "claim_subscripts": {},
+      "implemented_return_path": "Measurements -> results database -> retraining -> retained prediction ensembles -> next designs.",
+      "limitation": "C is not assigned to the extracted discovery-efficiency question. The CV comparison design is not fully reverified this round; reported predictive improvement is retained in prose, not negated.",
+      "primary_locators": "Formal article abstract verified 11 Nov; Fig.5/numerical methods inherited from documented 7 Nov extraction; see access audit"
+    },
+    {
+      "id": "CHEM6-SHENG",
+      "configuration": "Sheng: electrokinetic campaign",
+      "source_keys": [
+        "ch6_sheng2024"
+      ],
+      "scope_and_retained_object": "A fitted surface guides kinetic measurements. The updated and frozen surfaces are compared in a reconstruction of the physical campaign.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_chemical",
+      "claim_subscripts": {},
+      "implemented_return_path": "Voltammograms -> updated GP response surface -> next scan-rate range under fixed classifier/selection logic.",
+      "limitation": "The table assesses the physical campaign; the secondary model-based contrast is not relabelled as a physical F or C test. Candidate-mechanism assumptions and human outlier follow-up remain visible.",
+      "primary_locators": "Main Figs.1–4; SI Note9, pp.S43–S45"
+    },
+    {
+      "id": "CHEM6-TAYLOR-SIM",
+      "configuration": "Taylor: simulated transfer tests",
+      "source_keys": [
+        "ch6_taylor2023"
+      ],
+      "scope_and_retained_object": "Historical measurements inform a new reaction search. Simulated comparisons show gains on some tasks and a loss on Suzuki R2.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "not_assessed",
+        "retained_capability": "supported",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "claim_subscripts": {
+        "retained_capability": "s"
+      },
+      "implemented_return_path": "Source-task reaction records + target observations -> fitted multitask GP -> candidate conditions.",
+      "limitation": "C support is bounded to favorable benchmark settings, not all tasks. Negative transfer is a reported counterexample; simulations do not establish a physical efficiency effect.",
+      "primary_locators": "Main simulated-transfer Results/Discussion, Figs.2–3 and Methods; Buchwald discussion inspected in main text, separate SI not fully audited"
+    },
+    {
+      "id": "CHEM6-TAYLOR-PHYS",
+      "configuration": "Taylor: physical C--H campaigns",
+      "source_keys": [
+        "ch6_taylor2023"
+      ],
+      "scope_and_retained_object": "Historical campaigns guide selection on successive substrates. The physical trials establish use across substrates. Matched comparisons were run in simulation.",
+      "five_claim_status": {
+        "scientific_output": "supported",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": "measured_chemical",
+      "claim_subscripts": {},
+      "implemented_return_path": "Earlier substrate results -> joint surrogate for later substrate optimization.",
+      "limitation": "Cross-substrate campaign lengths confound task difficulty and inherited experience. Low yield on the difficult physical substrate is not independently identified negative transfer.",
+      "primary_locators": "C–H activation Results, Fig.6; Methods",
+      "table_summary": "Historical campaigns guide selection on successive substrates in physical trials. Matched comparisons of transfer benefit used simulated tasks."
+    },
+    {
+      "id": "CHEM6-ADMET",
+      "configuration": "ADMET-EvO: recipe efficiency",
+      "source_keys": [
+        "admetevo",
+        "admetevo2026artifacts"
+      ],
+      "scope_and_retained_object": "Fresh validation tests the selected recipes. The cost comparison covers fitting those recipes, with performance assessed on endpoint-specific metrics.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "not_assessed",
+        "retained_capability": "supported",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "claim_subscripts": {
+        "retained_capability": "c"
+      },
+      "implemented_return_path": "Development intervention evidence -> score-only/compute-aware selection -> recipe freeze -> fresh-validation fitting.",
+      "limitation": "C means recipe-cost benefit, not longitudinal improver gain, source-memory attribution, total research efficiency or equivalent scientific utility across all endpoints. 20/22 counts point estimates, not 20 separate NI tests.",
+      "primary_locators": "Paper §2.3/Fig.2C/§3.5; fixed artifact routing, certification, plotting scripts"
+    },
+    {
+      "id": "CHEM6-MOLRSI",
+      "configuration": "MolRSI: antibacterial memory comparison",
+      "source_keys": [
+        "molrsi2026"
+      ],
+      "scope_and_retained_object": "Combined workflow, edit, and execution histories improved ranking on six held-out endpoints under a common 20-attempt target allowance. The comparison tests the histories together.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "not_assessed",
+        "retained_capability": "supported",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "claim_subscripts": {},
+      "implemented_return_path": "25 source-task histories -> task-weighted workflow/parent choice, proposal and repair -> six target searches.",
+      "limitation": "Both arms learn within targets; five splits are not five independent searches. Matched attempts are not matched total costs; highly overlapping supplied SMILES restrict chemical-domain extrapolation.",
+      "primary_locators": "arXiv v2 Fig.2e, Methods4.1–4.3, SI S2–S3",
+      "table_summary": "Combined workflow, edit, and execution histories improved ranking on six held-out endpoints under a common 20-attempt target allowance. All three histories were supplied together."
+    },
+    {
+      "id": "CHEM6-RSI-RELEASE",
+      "configuration": "RSI-Anything: chemical release",
+      "source_keys": [
+        "rsianythingchemrelease"
+      ],
+      "scope_and_retained_object": "Replaying measured yields updates the best result and removes tested conditions. Predictions and the selection rule stay fixed. The paper evaluates a separate configuration.",
+      "five_claim_status": {
+        "scientific_output": "not_assessed",
+        "feedback_use": "not_assessed",
+        "retained_capability": "not_assessed",
+        "improver_gain": "not_reported_in_inspected_scope",
+        "recursive_origin": "not_reported_in_inspected_scope"
+      },
+      "scientific_output_kind": null,
+      "claim_subscripts": {},
+      "implemented_return_path": "Replayed measured yield -> incumbent/available pool -> fixed-EI selection.",
+      "limitation": "100 replay runs are not prospective physical campaigns; raw target labels are not exported. Release results do not reproduce the paper BO comparator.",
+      "primary_locators": "Pinned README, selector.py, evaluation.json, validation.json"
+    }
+  ]
+}

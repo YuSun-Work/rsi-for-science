@@ -177,8 +177,10 @@
   "sources": [
     {
       "source_key": "alabcorrection",
-      "version": "Author Correction, 19 January 2026",
-      "locator": "Correction notice, p. 1",
+      "claim_record_id": "MAT-REV-10",
+      "version": "Author Correction, online2026-01-19",
+      "locator": "Correction notice p.1",
+      "access": "Targeted author-hosted primary PDF read2026-11-11; corrected SI not rechecked in this appendix audit",
       "url": "https://doi.org/10.1038/s41586-025-09992-y",
       "scope": "Author-reported reanalysis of the original samples."
     }

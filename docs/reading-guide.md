@@ -1,5 +1,7 @@
 # Reading guide
 
+The section and page links below open the [7 December 2026 edition](../paper/survey.pdf). The [10 December revision](../paper/survey-reviewed.pdf) is accompanied by its [evidence tables and templates](edition-notes.md#10-december-2026-manuscript-revision).
+
 A laboratory can test a promising charging protocol on fifty fresh cells and still have observed only one search that found it. This is the puzzle that opens §2. To read the survey, pick a scientific result you care about and ask what a second investigation could inherit from the first. [Survey PDF](../paper/survey.pdf) · [Resource index](../resources/README.md) · [Repository overview](../README.md)
 
 The [evidence map](evidence-map.md) opens each comparison in Figure 13, and the [evaluation guide](evaluating-rsi.md) works through common starting states, independent confirmation and replication.

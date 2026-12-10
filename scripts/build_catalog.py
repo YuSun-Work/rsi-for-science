@@ -229,7 +229,7 @@ HOME_COPY = {
         "intro": "The **{n} studies in the ARBOR catalog** are grouped by their primary field. "
                  "The first seven fields follow the scientific domains of the survey. "
                  "Two cross-disciplinary collections cover robotics and automated laboratories, and scientific agents. "
-                 "The manuscript’s [242 references](paper/references.bib) also cover its foundations, methodology and research agenda.",
+                 "The 7 December manuscript’s [242 references](paper/references.bib) also cover its foundations, methodology and research agenda.",
         "instructions": "Choose a subfield to jump to its papers. Each full title opens the primary source. "
                         "The short name opens our notes on what carried forward and how it was tested.",
         "field_head": "Field", "topic_head": "Subfields", "cross": "Cross-disciplinary",
@@ -239,7 +239,7 @@ HOME_COPY = {
     "zh": {
         "heading": "按领域与子方向查阅文献",
         "intro": "ARBOR 收录的 **{n} 项研究**在这里各按一个主领域列出。前七个领域对应综述讨论的七个学科，"
-                 "另设“机器人与自动化实验室”和“科学智能体”两个跨学科分支。论文的[242 条参考文献](paper/references.bib)还涵盖理论基础、评估方法和研究议程。",
+                 "另设“机器人与自动化实验室”和“科学智能体”两个跨学科分支。12 月 7 日版论文的[242 条参考文献](paper/references.bib)还涵盖理论基础、评估方法和研究议程。",
         "instructions": "点击子方向即可跳到对应论文。论文全名链接至原文，研究简称链接至中文解读，可查看研究保留了什么，以及作者怎样检验其价值。",
         "field_head": "领域", "topic_head": "子方向", "cross": "跨学科",
         "count": "{n} 项研究", "guide": "领域详解", "top": "返回领域总览",

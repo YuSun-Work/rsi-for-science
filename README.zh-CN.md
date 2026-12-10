@@ -12,9 +12,11 @@
 <p align="center">一轮实验究竟改变了什么？是科学知识（K）、下一轮可复用的研究能力（C），还是更新这种能力的程序（U）？</p>
 
 <p align="center">
-  <a href="paper/survey.pdf"><img src="assets/navigation/paper.zh.svg" alt="阅读综述 PDF" height="32"></a>&nbsp;<a href="https://sciaporia.github.io/ai4science-atlas/"><img src="assets/navigation/atlas.zh.svg" alt="打开 ARBOR 交互图谱" height="32"></a>
+  <a href="paper/survey-reviewed.pdf"><img src="assets/navigation/paper.zh.svg" alt="阅读综述 PDF" height="32"></a>&nbsp;<a href="https://sciaporia.github.io/ai4science-atlas/"><img src="assets/navigation/atlas.zh.svg" alt="打开 ARBOR 交互图谱" height="32"></a>
   <a href="paper/survey.bib"><img src="assets/navigation/cite.zh.svg" alt="获取论文 BibTeX 引用" height="32"></a>&nbsp;<a href="README.md"><img src="assets/navigation/language.zh.svg" alt="Read in English" height="32"></a>
 </p>
+
+**2026 年 12 月 10 日修订版。** [阅读修订稿](paper/survey-reviewed.pdf) · [证据表、可填写模板和新版书目](docs/edition-notes.md#10-december-2026-manuscript-revision)。下方导读的页码沿用 [12 月 7 日原稿](paper/survey.pdf)。
 
 <p align="center">
   <strong><a href="#study-directory">按领域查论文</a>&nbsp;&nbsp;&nbsp;<a href="#mechanisms">改进机制</a> &nbsp; <a href="#evidence">证据图谱</a>&nbsp;&nbsp;&nbsp;<a href="#evaluation">实验评估</a></strong>
@@ -32,7 +34,7 @@
 
 ## 按领域与子方向查阅文献
 
-ARBOR 收录的 **141 项研究**在这里各按一个主领域列出。前七个领域对应综述讨论的七个学科，另设“机器人与自动化实验室”和“科学智能体”两个跨学科分支。论文的[242 条参考文献](paper/references.bib)还涵盖理论基础、评估方法和研究议程。
+ARBOR 收录的 **141 项研究**在这里各按一个主领域列出。前七个领域对应综述讨论的七个学科，另设“机器人与自动化实验室”和“科学智能体”两个跨学科分支。12 月 7 日版论文的[242 条参考文献](paper/references.bib)还涵盖理论基础、评估方法和研究议程。
 
 点击子方向即可跳到对应论文。论文全名链接至原文，研究简称链接至中文解读，可查看研究保留了什么，以及作者怎样检验其价值。
 
@@ -547,8 +549,8 @@ ARBOR 收录的 **141 项研究**在这里各按一个主领域列出。前七�
 
 ## 论文、数据与引用
 
-首轮文献检索截至 **2026 年 11 月 2 日**。随后至 **12 月 3 日**的定向更新纳入了十篇预印本。全文含 16 个正文章节、参考文献和产业观点附录。ARBOR 图谱还收录了超出论文书目范围的研究。[完整章节与页码](docs/reading-guide.md#section-map) · [论文的 242 条参考文献（BibTeX）](paper/references.bib) · [双语交互图谱](https://sciaporia.github.io/ai4science-atlas/)
+首轮文献检索截至 **2026 年 11 月 2 日**。随后至 **12 月 3 日**的定向更新纳入了十篇预印本。全文含 16 个正文章节、参考文献和产业观点附录。ARBOR 图谱还收录了超出论文书目范围的研究。[12 月 7 日版章节及页码](docs/reading-guide.md#section-map) · [修订稿书目（BibTeX）](paper/references-reviewed.bib) · [双语交互图谱](https://sciaporia.github.io/ai4science-atlas/)
 
-**引用论文**　Yu Sun et al. (2026). *Recursive Self-Improvement for Science: A Survey*. [含全部 22 位作者的 BibTeX](paper/survey.bib) · [GitHub 引用信息](CITATION.cff)
+**引用论文**　Yu Sun et al. (2026). *Recursive Self-Improvement for Science: From Automated Discovery to Learning How to Discover*. [12 月 10 日修订稿的 BibTeX](paper/survey.bib) · [GitHub 引用信息](CITATION.cff)
 
 **参与维护**　欢迎推荐研究、指出已更正的结果，或说明一项新比较如何改变现有判断。请附来源版本，以及其他读者可核查的图、表或章节。[贡献指南](CONTRIBUTING.md) · [提交问题或建议](https://github.com/YuSun-Work/rsi-for-science/issues/new/choose) · [历次版本](https://github.com/YuSun-Work/rsi-for-science/releases)

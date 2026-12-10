@@ -1,0 +1,143 @@
+{
+  "description": "Source and version checks moved from bibliographic notes. Original notes document the manuscript authors’ earlier inspections. Bibliographic notes identify the edition cited.",
+  "records": [
+    {
+      "citekey": "stella2025",
+      "bibliography": "bibliography/life_sciences.bib",
+      "original_note": "Inspected v1, 2025-07-01",
+      "bibliographic_note": "Preprint v1, 2025-07-01"
+    },
+    {
+      "citekey": "robin2026",
+      "bibliography": "bibliography/life_sciences.bib",
+      "original_note": "Inspected Published online 2026-05-19; version of record 2026-07-01",
+      "bibliographic_note": "Published online 19 May 2026. July 2026 issue"
+    },
+    {
+      "citekey": "feedbackperturbation2026",
+      "bibliography": "bibliography/life_sciences.bib",
+      "original_note": "Inspected v1, 2026-03-27",
+      "bibliographic_note": "Preprint v1, 2026-03-27"
+    },
+    {
+      "citekey": "stella2026v2",
+      "bibliography": "bibliography/life_sciences.bib",
+      "original_note": "Version 2 posted 2026-01-25; version chain related to the separately cited arXiv v1. Metadata and abstract inspected; not a full revision audit.",
+      "bibliographic_note": "Version 2 posted 2026-01-25"
+    },
+    {
+      "citekey": "pan2026diffsyn",
+      "bibliography": "bibliography/materials.bib",
+      "original_note": "Published online 2 February 2026; detailed methods inspected in arXiv:2509.17094v2 (25 September 2025)",
+      "bibliographic_note": "Published online 2 February 2026. Preprint arXiv:2509.17094v2, 25 September 2025"
+    },
+    {
+      "citekey": "math_deepseek2024",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Inspected preprint version v1, 2024-05-23",
+      "bibliographic_note": "Preprint v1, 2024-05-23"
+    },
+    {
+      "citekey": "math_deepseek15",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Inspected preprint version v1, 2024-08-15",
+      "bibliographic_note": "Preprint v1, 2024-08-15"
+    },
+    {
+      "citekey": "math_leanagent",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "First posted 2024; official ICLR 2025 paper and arXiv:2410.06209v8 checked 11 November 2026.",
+      "bibliographic_note": "ICLR 2025. Preprint arXiv:2410.06209v8"
+    },
+    {
+      "citekey": "math_stp",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Final proceedings version checked 11 November 2026; arXiv:2502.00212v4 inspected for version comparison.",
+      "bibliographic_note": "Proceedings version. Preprint arXiv:2502.00212v4"
+    },
+    {
+      "citekey": "math_selfplaytheory",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Preprint v1, 2026-06-01; assumptions, theorem, sampling cost and limitations inspected 11 November 2026",
+      "bibliographic_note": "Preprint v1, 2026-06-01"
+    },
+    {
+      "citekey": "math_aletheia",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Inspected preprint version v3, 2026-03-06; first public version 2026-02-10",
+      "bibliographic_note": "Preprint v3, 2026-03-06; first public version 2026-02-10"
+    },
+    {
+      "citekey": "math_firstproof",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Inspected full preprint version v3, 2026-03-15; first public version 2026-02-24",
+      "bibliographic_note": "Preprint v3, 2026-03-15; first public version 2026-02-24"
+    },
+    {
+      "citekey": "math_firstproof_challenge",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "Inspected preprint version v2, deposited 2026-03-16; first public version 2026-02-05",
+      "bibliographic_note": "Preprint v2, deposited 2026-03-16; first public version 2026-02-05"
+    },
+    {
+      "citekey": "math_alphadev_code",
+      "bibliography": "bibliography/mathematics_expansion.bib",
+      "original_note": "GenerateSortTestCases and GenerateVariableSortTestCases inspected 2026-11-11; repository archived 2024-08-22; tests not executed in this review",
+      "bibliographic_note": "Repository archived 22 August 2024"
+    },
+    {
+      "citekey": "adr2019",
+      "bibliography": "bibliography/robotics_pipelines.bib",
+      "original_note": "Inspected arXiv v1, 16 October 2019.",
+      "bibliographic_note": "arXiv v1, 16 October 2019."
+    },
+    {
+      "citekey": "sime2025",
+      "bibliography": "bibliography/robotics_pipelines.bib",
+      "original_note": "Inspected arXiv v1, 2 May 2025.",
+      "bibliographic_note": "arXiv v1, 2 May 2025."
+    },
+    {
+      "citekey": "learnedoptimizer",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "Methods checked in arXiv:1606.04474v2, 30 November 2016",
+      "bibliographic_note": "Preprint arXiv:1606.04474v2, 30 November 2016"
+    },
+    {
+      "citekey": "awm",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "ICML 2025 proceedings; earlier inspected preprint v1, 2024-09-11. Earlier inspected version: https://arxiv.org/abs/2409.07429v1",
+      "bibliographic_note": "ICML 2025 proceedings"
+    },
+    {
+      "citekey": "dspy",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "ICLR 2024 conference PDF; earlier inspected preprint v1, 2023-10-05. Earlier inspected version: https://arxiv.org/abs/2310.03714v1",
+      "bibliographic_note": "ICLR 2024 conference PDF"
+    },
+    {
+      "citekey": "textgrad",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "Version of record, 2025-03-19; earlier inspected preprint v1, 2024-06-11. Earlier inspected version: https://arxiv.org/abs/2406.07496v1",
+      "bibliographic_note": "Version of record, 2025-03-19"
+    },
+    {
+      "citekey": "reflexion",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "NeurIPS 2023 official proceedings; inspected arXiv v4, 2023-10-10. Earlier inspected version: https://arxiv.org/html/2303.11366v4",
+      "bibliographic_note": "NeurIPS 2023 official proceedings"
+    },
+    {
+      "citekey": "swarmrsi",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "v2, 2026-10-19; first version 2026-10-14. Cross-task evidence also checked in v3, 2026-11-02",
+      "bibliographic_note": "v2, 2026-10-19; first version 2026-10-14. Version 3, 2 November 2026"
+    },
+    {
+      "citekey": "wainrib2026",
+      "bibliography": "bibliography/shared.bib",
+      "original_note": "Inspected v1, 2026-03-27",
+      "bibliographic_note": "Preprint v1, 2026-03-27"
+    }
+  ]
+}

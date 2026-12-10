@@ -4,6 +4,14 @@
 
 The November ARBOR collection held 130 studies. Eleven entries in the December project edition bring that collection to 141. Five of the eleven connect to discussions in the revised survey, and six extend the reading beyond it. The manuscript’s targeted search ended on 3 December. An atlas entry’s publication date, its inclusion in the atlas, and its inclusion in the manuscript are separate events.
 
+## 10 December 2026 manuscript revision
+
+The [revised manuscript](../paper/survey-reviewed.pdf) distinguishes evidence that feedback changed a decision from evidence that it improved an outcome. The public tables for [life sciences](../evidence/chapter5_evidence_matrix.json), [chemistry](../evidence/chapter6_evidence_matrix.json) and [materials](../evidence/chapter7_evidence_matrix.json) specify which claim was assessed. Their filenames retain the chapter numbering used in the underlying evidence records.
+
+The [fillable evaluation protocol](../resources/evaluation-template.json), [worked A-Lab correction record](../resources/alab-report.json) and [materials inheritance template](../resources/materials-inheritance-template.json) accompany the paper. The [main-text bibliography](../paper/references-reviewed.bib) lists the works cited in this edition. The [source and version notes](../evidence/bibliographic_source_notes.json) preserve the checks moved out of the printed references.
+
+The page-by-page companion still opens the [7 December PDF](../paper/survey.pdf) and its [reference library](../paper/references.bib). To cite the revision, use the [current author list and citation](../paper/survey.bib).
+
 ## Which experiment would the researcher choose next?
 
 - **Color formulation.** Two optimizers used the same apparatus to match target spectra. Six independent campaigns of 48 rounds each make variation across physical searches visible. Iteration savings depended on the spectrum. Look for the unit over which the comparison repeats. [Color formulation testbed](../resources/fields/chemistry.md#study-color-formulation-testbed)

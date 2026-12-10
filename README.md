@@ -12,9 +12,11 @@
 <p align="center">Did the experiment advance scientific knowledge (K), improve a reusable capability (C), or change the procedure that updates that capability (U)?</p>
 
 <p align="center">
-  <a href="paper/survey.pdf"><img src="assets/navigation/paper.en.svg" alt="Read the survey PDF" height="32"></a>&nbsp;<a href="https://sciaporia.github.io/ai4science-atlas/"><img src="assets/navigation/atlas.en.svg" alt="Open the interactive ARBOR atlas" height="32"></a>
+  <a href="paper/survey-reviewed.pdf"><img src="assets/navigation/paper.en.svg" alt="Read the survey PDF" height="32"></a>&nbsp;<a href="https://sciaporia.github.io/ai4science-atlas/"><img src="assets/navigation/atlas.en.svg" alt="Open the interactive ARBOR atlas" height="32"></a>
   <a href="paper/survey.bib"><img src="assets/navigation/cite.en.svg" alt="Cite the paper in BibTeX" height="32"></a>&nbsp;<a href="README.zh-CN.md"><img src="assets/navigation/language.en.svg" alt="读中文" height="32"></a>
 </p>
+
+**10 December 2026 revision.** [Read the revised manuscript](paper/survey-reviewed.pdf) · [Evidence tables, templates and bibliography](docs/edition-notes.md#10-december-2026-manuscript-revision). Page links in the reading guides refer to the [7 December manuscript](paper/survey.pdf).
 
 <p align="center">
   <strong><a href="#study-directory">Papers&nbsp;by&nbsp;field</a>&nbsp;&nbsp;&nbsp;<a href="#mechanisms">Mechanisms</a> &nbsp; <a href="#evidence">Evidence&nbsp;map</a>&nbsp;&nbsp;&nbsp;<a href="#evaluation">Evaluation</a></strong>
@@ -32,7 +34,7 @@
 
 ## Literature by field and subfield
 
-The **141 studies in the ARBOR catalog** are grouped by their primary field. The first seven fields follow the scientific domains of the survey. Two cross-disciplinary collections cover robotics and automated laboratories, and scientific agents. The manuscript’s [242 references](paper/references.bib) also cover its foundations, methodology and research agenda.
+The **141 studies in the ARBOR catalog** are grouped by their primary field. The first seven fields follow the scientific domains of the survey. Two cross-disciplinary collections cover robotics and automated laboratories, and scientific agents. The 7 December manuscript’s [242 references](paper/references.bib) also cover its foundations, methodology and research agenda.
 
 Choose a subfield to jump to its papers. Each full title opens the primary source. The short name opens our notes on what carried forward and how it was tested.
 
@@ -547,8 +549,8 @@ These are proposed tests. Their interpretation depends on defining the populatio
 
 ## Paper, data and citation
 
-The initial literature review covered work through **2 November 2026**. A targeted update through **3 December 2026** added ten preprints. The 114-page PDF has 16 numbered sections, a reference list and an industry appendix. The ARBOR collection extends beyond the works cited in the manuscript. [Section-by-section guide](docs/reading-guide.md#section-map) · [242 manuscript references as BibTeX](paper/references.bib) · [Interactive bilingual atlas](https://sciaporia.github.io/ai4science-atlas/)
+The initial literature review covered work through **2 November 2026**. A targeted update through **3 December 2026** added ten preprints. The manuscript has 16 numbered sections, a reference list and an industry appendix. The ARBOR collection extends beyond the works cited in the manuscript. [7 December section and page guide](docs/reading-guide.md#section-map) · [Revised manuscript bibliography](paper/references-reviewed.bib) · [Interactive bilingual atlas](https://sciaporia.github.io/ai4science-atlas/)
 
-**Cite the survey.** Yu Sun et al. (2026). *Recursive Self-Improvement for Science: A Survey*. [Full 22-author BibTeX entry](paper/survey.bib) · [GitHub citation metadata](CITATION.cff)
+**Cite the survey.** Yu Sun et al. (2026). *Recursive Self-Improvement for Science: From Automated Discovery to Learning How to Discover*. [BibTeX for the 10 December revision](paper/survey.bib) · [GitHub citation metadata](CITATION.cff)
 
 **Improve an entry.** Suggest a study, point to a corrected result, or explain which comparison changes the interpretation. Include the source version and a figure, table or section a second reader can check. [Contribution guide](CONTRIBUTING.md) · [Open an issue](https://github.com/YuSun-Work/rsi-for-science/issues/new/choose) · [Editions](https://github.com/YuSun-Work/rsi-for-science/releases)
